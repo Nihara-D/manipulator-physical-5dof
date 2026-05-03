@@ -1,0 +1,15 @@
+# Joint mapping configuration for gem_cutter_hardware
+# Maps ROS2 joint names to ESP32 servo IDs (0-4)
+# joint6_tool_yaw is not mapped as it doesn't exist on the real 5-DOF robot
+
+joint_mapping:
+  joint1_base_yaw: 0
+  joint2_shoulder_pitch: 1
+  joint3_elbow_pitch: 2
+  joint4_wrist_pitch: 3
+  joint5_wrist_roll: 4
+  # joint6_tool_yaw is virtual and not mapped to any servo
+
+
+
+

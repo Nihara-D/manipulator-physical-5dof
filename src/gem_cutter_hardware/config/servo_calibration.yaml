@@ -1,0 +1,39 @@
+# Servo calibration parameters
+# These values should match the calibration done via the GUI
+# Units are in microseconds (us)
+# Default values are standard MG996R specifications
+
+servos:
+  - id: 0  # joint1_base_yaw
+    min_us: 500
+    max_us: 2500
+    center_us: 1500
+    name: "Base Yaw"
+    
+  - id: 1  # joint2_shoulder_pitch
+    min_us: 500
+    max_us: 2500
+    center_us: 1500
+    name: "Shoulder Pitch"
+    
+  - id: 2  # joint3_elbow_pitch
+    min_us: 500
+    max_us: 2500
+    center_us: 1500
+    name: "Elbow Pitch"
+    
+  - id: 3  # joint4_wrist_pitch
+    min_us: 500
+    max_us: 2500
+    center_us: 1500
+    name: "Wrist Pitch"
+    
+  - id: 4  # joint5_wrist_roll
+    min_us: 500
+    max_us: 2500
+    center_us: 1500
+    name: "Wrist Roll"
+
+
+
+

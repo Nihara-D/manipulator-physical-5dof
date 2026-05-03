@@ -1,0 +1,711 @@
+[INFO] [launch]: All log files can be found below /home/kiran_gunathilaka/.ros/log/2026-03-10-09-37-55-181472-kiranubuntu-100325
+[INFO] [launch]: Default logging verbosity is set to INFO
+[sim_with_moveit] Using SIMULATION mode (mock_components)
+[INFO] [static_transform_publisher-1]: process started with pid [100378]
+[INFO] [robot_state_publisher-2]: process started with pid [100379]
+[INFO] [move_group-3]: process started with pid [100380]
+[INFO] [rviz2-4]: process started with pid [100381]
+[static_transform_publisher-1] [INFO] [1773115675.621424306] [static_transform_publisher0]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'world' to 'base_link'
+[robot_state_publisher-2] [WARN] [1773115675.627652217] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1773115675.627953524] [robot_state_publisher]: Robot initialized
+[move_group-3] [INFO] [1773115675.672701210] [move_group.moveit.moveit.ros.rdf_loader]: Loaded robot model in 0.00271415 seconds
+[move_group-3] [INFO] [1773115675.672766239] [move_group.moveit.moveit.core.robot_model]: Loading robot model 'gem_cutter_arm'...
+[move_group-3] [WARN] [1773115675.672925672] [move_group.moveit.moveit.core.robot_model]: Could not identify parent group for end-effector 'ee_tool'
+[move_group-3] [WARN] [1773115675.676770030] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[move_group-3] [INFO] [1773115675.676881146] [move_group.moveit.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'gem_cutter': 1 1 1 1 1 1
+[move_group-3] [INFO] [1773115675.694993233] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-3] [INFO] [1773115675.695695410] [move_group.moveit.moveit.ros.moveit_cpp]: Listening to 'joint_states' for joint states
+[move_group-3] [INFO] [1773115675.696601820] [move_group.moveit.moveit.ros.current_state_monitor]: Listening to joint states on topic 'joint_states'
+[move_group-3] [INFO] [1773115675.697319623] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/attached_collision_object' for attached collision objects
+[move_group-3] [INFO] [1773115675.697352763] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopping existing planning scene publisher.
+[move_group-3] [INFO] [1773115675.697592723] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopped publishing maintained planning scene.
+[move_group-3] [INFO] [1773115675.698798793] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-3] [INFO] [1773115675.698945503] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[move_group-3] [INFO] [1773115675.699899642] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/planning_scene'
+[move_group-3] [INFO] [1773115675.699926619] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting world geometry update monitor for collision objects, attached objects, octomap updates.
+[move_group-3] [INFO] [1773115675.700331044] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'collision_object'
+[move_group-3] [INFO] [1773115675.700720027] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'planning_scene_world' for planning scene world geometry
+[move_group-3] [WARN] [1773115675.700842677] [move_group.moveit.moveit.ros.occupancy_map_monitor]: Resolution not specified for Octomap. Assuming resolution = 0.1 instead
+[move_group-3] [ERROR] [1773115675.700882122] [move_group.moveit.moveit.ros.occupancy_map_monitor]: No 3D sensor plugin(s) defined for octomap updates
+[move_group-3] [INFO] [1773115675.720948972] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'OMPL'
+[move_group-3] [INFO] [1773115675.721803507] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115675.722788585] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115675.722848826] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1773115675.723176787] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1773115675.723195467] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1773115675.723230418] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1773115675.723239407] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1773115675.723252406] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1773115675.724196996] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1773115675.728828901] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1773115675.728961405] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1773115675.731839818] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1773115675.731894897] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1773115675.733289874] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1773115675.738961123] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'CHOMP'
+[move_group-3] [INFO] [1773115675.739703847] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115675.739774757] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115675.739783208] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1773115675.739971125] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1773115675.739985929] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1773115675.740020805] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1773115675.740035227] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1773115675.740058229] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1773115675.741373377] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1773115675.742643704] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1773115675.742777718] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1773115675.743955073] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1773115675.744062144] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1773115675.745197913] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1773115675.750106765] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[move_group-3] [INFO] [1773115675.753610217] [move_group.moveit.moveit.planners.pilz.command_planner]: Available plugins: pilz_industrial_motion_planner/PlanningContextLoaderCIRC pilz_industrial_motion_planner/PlanningContextLoaderLIN pilz_industrial_motion_planner/PlanningContextLoaderPTP 
+[move_group-3] [INFO] [1773115675.753631997] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderCIRC
+[move_group-3] [INFO] [1773115675.754823166] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [CIRC]
+[move_group-3] [INFO] [1773115675.754844329] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderLIN
+[move_group-3] [INFO] [1773115675.755694452] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [LIN]
+[move_group-3] [INFO] [1773115675.755712988] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderPTP
+[move_group-3] [INFO] [1773115675.756569154] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [PTP]
+[move_group-3] [INFO] [1773115675.756606285] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'Pilz Industrial Motion Planner'
+[move_group-3] [INFO] [1773115675.757731393] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115675.758290945] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115675.758371163] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1773115675.758979056] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1773115675.758998605] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1773115675.759039787] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1773115675.759047666] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1773115675.759065141] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1773115675.760411862] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1773115675.761934627] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1773115675.762052147] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1773115675.763654703] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1773115675.768918621] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'STOMP'
+[move_group-3] [INFO] [1773115675.769779931] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115675.769856293] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115675.769866056] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1773115675.770034191] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1773115675.770049653] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1773115675.770073158] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1773115675.770079386] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1773115675.770092358] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1773115675.770931425] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1773115675.771291947] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1773115675.771304951] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1773115675.771633487] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1773115675.771648372] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1773115675.772378618] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1773115675.801353091] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for gem_cutter_controller
+[move_group-3] [INFO] [1773115675.801519461] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115675.801550054] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115675.801771344] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Trajectory execution is managing controllers
+[move_group-3] [INFO] [1773115675.801790309] [move_group]: MoveGroup debug mode is ON
+[move_group-3] [INFO] [1773115675.828953544] [move_group.moveit.moveit.planners.pilz.move_group_sequence_action]: initialize move group sequence action
+[move_group-3] [INFO] [1773115675.833885731] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[move_group-3] [INFO] [1773115675.834130241] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[move_group-3] [INFO] [1773115675.836355717] [move_group.moveit.moveit.ros.move_group.executable]: 
+[move_group-3] 
+[move_group-3] ********************************************************
+[move_group-3] * MoveGroup using: 
+[move_group-3] *     - apply_planning_scene_service
+[move_group-3] *     - clear_octomap_service
+[move_group-3] *     - get_group_urdf
+[move_group-3] *     - load_geometry_from_file
+[move_group-3] *     - CartesianPathService
+[move_group-3] *     - execute_trajectory_action
+[move_group-3] *     - get_planning_scene_service
+[move_group-3] *     - kinematics_service
+[move_group-3] *     - move_action
+[move_group-3] *     - motion_plan_service
+[move_group-3] *     - query_planners_service
+[move_group-3] *     - state_validation_service
+[move_group-3] *     - save_geometry_to_file
+[move_group-3] *     - SequenceAction
+[move_group-3] *     - SequenceService
+[move_group-3] ********************************************************
+[move_group-3] 
+[move_group-3] [INFO] [1773115675.836409196] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context using pipeline ompl
+[move_group-3] [INFO] [1773115675.836422470] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context initialization complete
+[move_group-3] [96mLoading 'move_group/ApplyPlanningSceneService'...[0m
+[move_group-3] [96mLoading 'move_group/ClearOctomapService'...[0m
+[move_group-3] [96mLoading 'move_group/GetUrdfService'...[0m
+[move_group-3] [96mLoading 'move_group/LoadGeometryFromFileService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupCartesianPathService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupExecuteTrajectoryAction'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupGetPlanningSceneService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupKinematicsService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupMoveAction'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupPlanService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupQueryPlannersService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupStateValidationService'...[0m
+[move_group-3] [96mLoading 'move_group/SaveGeometryToFileService'...[0m
+[move_group-3] [96mLoading 'pilz_industrial_motion_planner/MoveGroupSequenceAction'...[0m
+[move_group-3] [96mLoading 'pilz_industrial_motion_planner/MoveGroupSequenceService'...[0m
+[move_group-3] 
+[move_group-3] [92mYou can start planning now![0m
+[move_group-3] 
+[rviz2-4] [INFO] [1773115676.297060131] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-4] [INFO] [1773115676.297123456] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[rviz2-4] [INFO] [1773115676.315918555] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-4] Warning: class_loader.impl: SEVERE WARNING!!! A namespace collision has occurred with plugin factory for class rviz_default_plugins::displays::InteractiveMarkerDisplay. New factory will OVERWRITE existing one. This situation occurs when libraries containing plugins are directly linked against an executable (the one running right now generating this message). Please separate plugins out into their own library or just don't link against the library and use either class_loader::ClassLoader/MultiLibraryClassLoader to open.
+[rviz2-4]          at line 321 in /opt/ros/jazzy/include/class_loader/class_loader/class_loader_core.hpp
+[INFO] [ros2_control_node-5]: process started with pid [100524]
+[ros2_control_node-5] [INFO] [1773115676.656149736] [controller_manager]: Using Steady (Monotonic) clock for triggering controller manager cycles.
+[ros2_control_node-5] [INFO] [1773115676.659947610] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[ros2_control_node-5] [INFO] [1773115676.661628475] [controller_manager]: update rate is 100 Hz
+[ros2_control_node-5] [INFO] [1773115676.661655026] [controller_manager]: Overruns handling is : enabled
+[ros2_control_node-5] [INFO] [1773115676.661662364] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[ros2_control_node-5] [WARN] [1773115676.661741963] [controller_manager]: Could not enable FIFO RT scheduling policy: with error number <1>(Operation not permitted). See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[ros2_control_node-5] [INFO] [1773115676.662590848] [controller_manager]: Received robot description from topic.
+[ros2_control_node-5] [INFO] [1773115676.666102754] [controller_manager]: Loading hardware 'FakeSystem' 
+[ros2_control_node-5] [INFO] [1773115676.666576929] [controller_manager]: Loaded hardware 'FakeSystem' from plugin 'mock_components/GenericSystem'
+[ros2_control_node-5] [INFO] [1773115676.666673190] [controller_manager]: Initialize hardware 'FakeSystem' 
+[ros2_control_node-5] [INFO] [1773115676.670130302] [controller_manager]: Successful initialization of hardware 'FakeSystem'
+[ros2_control_node-5] [INFO] [1773115676.670425883] [resource_manager]: 'configure' hardware 'FakeSystem' 
+[ros2_control_node-5] [INFO] [1773115676.670502201] [resource_manager]: Successful 'configure' of hardware 'FakeSystem'
+[ros2_control_node-5] [INFO] [1773115676.670511754] [resource_manager]: 'activate' hardware 'FakeSystem' 
+[ros2_control_node-5] [INFO] [1773115676.670518927] [resource_manager]: Successful 'activate' of hardware 'FakeSystem'
+[ros2_control_node-5] [INFO] [1773115676.670549873] [controller_manager]: Registering statistics for : FakeSystem
+[ros2_control_node-5] [INFO] [1773115676.670629422] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[rviz2-4] [ERROR] [1773115679.440960344] [moveit_648001674.moveit.ros.motion_planning_frame]: Action server: /recognize_objects not available
+[rviz2-4] [INFO] [1773115679.454463737] [moveit_648001674.moveit.ros.motion_planning_frame]: MoveGroup namespace changed: / -> . Reloading params.
+[INFO] [spawn_scene.py-6]: process started with pid [100733]
+[rviz2-4] [INFO] [1773115679.924786305] [moveit_648001674.moveit.ros.rdf_loader]: Loaded robot model in 0.423386 seconds
+[rviz2-4] [INFO] [1773115679.924895453] [moveit_648001674.moveit.core.robot_model]: Loading robot model 'gem_cutter_arm'...
+[rviz2-4] [WARN] [1773115679.925236421] [moveit_648001674.moveit.core.robot_model]: Could not identify parent group for end-effector 'ee_tool'
+[rviz2-4] [WARN] [1773115679.931486070] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[rviz2-4] [INFO] [1773115679.931655197] [moveit_648001674.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'gem_cutter': 1 1 1 1 1 1
+[rviz2-4] [INFO] [1773115679.943901885] [moveit_648001674.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[rviz2-4] [INFO] [1773115679.945442326] [moveit_648001674.moveit.ros.planning_scene_monitor]: Listening to '/monitored_planning_scene'
+[rviz2-4] [INFO] [1773115679.955202549] [interactive_marker_display_106039666855072]: Connected on namespace: /rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic
+[rviz2-4] [WARN] [1773115679.961880967] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[rviz2-4] [INFO] [1773115679.966779147] [moveit_648001674.moveit.ros.motion_planning_frame]: group gem_cutter
+[rviz2-4] [INFO] [1773115679.966806885] [moveit_648001674.moveit.ros.motion_planning_frame]: Constructing new MoveGroup connection for group 'gem_cutter' in namespace ''
+[rviz2-4] [INFO] [1773115679.978284024] [interactive_marker_display_106039666855072]: Sending request for interactive markers
+[rviz2-4] [INFO] [1773115679.987113257] [moveit_648001674.moveit.ros.move_group_interface]: Ready to take commands for planning group gem_cutter.
+[rviz2-4] [INFO] [1773115679.988181269] [moveit_648001674.moveit.ros.motion_planning_frame]: group gem_cutter
+[rviz2-4] [INFO] [1773115680.008190934] [interactive_marker_display_106039666855072]: Service response received for initialization
+[INFO] [spawner-7]: process started with pid [100809]
+[ros2_control_node-5] [INFO] [1773115681.067724437] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[ros2_control_node-5] [INFO] [1773115681.067757083] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ros2_control_node-5] [INFO] [1773115681.071244516] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args -p use_sim_time:=False --params-file /tmp/launch_params_npwjh9ik --params-file /home/kiran_gunathilaka/development/ros/gem_cutter_manipulator/install/gem_cutter_moveit_config/share/gem_cutter_moveit_config/config/ros2_controllers.yaml 
+[spawner-7] [INFO] [1773115681.095880406] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2_control_node-5] [INFO] [1773115681.096808348] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[ros2_control_node-5] [INFO] [1773115681.096959639] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ros2_control_node-5] [INFO] [1773115681.102888230] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[ros2_control_node-5] [INFO] [1773115681.112243805] [controller_manager]: Successfully switched controllers!
+[spawner-7] [INFO] [1773115681.124500392] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[ros2_control_node-5] [INFO] [1773115681.126880043] [controller_manager]: Loading controller : 'gem_cutter_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[ros2_control_node-5] [INFO] [1773115681.126934626] [controller_manager]: Loading controller 'gem_cutter_controller'
+[ros2_control_node-5] [INFO] [1773115681.130202136] [controller_manager]: Controller 'gem_cutter_controller' node arguments: --ros-args -p use_sim_time:=False --params-file /tmp/launch_params_npwjh9ik --params-file /home/kiran_gunathilaka/development/ros/gem_cutter_manipulator/install/gem_cutter_moveit_config/share/gem_cutter_moveit_config/config/ros2_controllers.yaml 
+[spawner-7] [INFO] [1773115681.153306730] [spawner_joint_state_broadcaster]: Loaded gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115681.153562435] [controller_manager]: Configuring controller: 'gem_cutter_controller'
+[ros2_control_node-5] [INFO] [1773115681.154044061] [gem_cutter_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[ros2_control_node-5] [INFO] [1773115681.154129771] [gem_cutter_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[ros2_control_node-5] [INFO] [1773115681.154192252] [gem_cutter_controller]: Using 'splines' interpolation method.
+[ros2_control_node-5] [INFO] [1773115681.157318859] [gem_cutter_controller]: Action status changes will be monitored at 20.00 Hz.
+[ros2_control_node-5] [INFO] [1773115681.173994535] [controller_manager]: Activating controllers: [ gem_cutter_controller ]
+[ros2_control_node-5] [INFO] [1773115681.182331075] [controller_manager]: Successfully switched controllers!
+[spawner-7] [INFO] [1773115681.194088733] [spawner_joint_state_broadcaster]: Configured and activated gem_cutter_controller
+[INFO] [spawner-7]: process has finished cleanly [pid 100809]
+[INFO] [gem_cutter_executor.py-8]: process started with pid [100884]
+[spawn_scene.py-6] [INFO] [1773115682.232294269] [gem_cutter_scene_spawner]: Publishing collision objects in frame: world
+[move_group-3] [INFO] [1773115682.232974199] [move_group.moveit.moveit.ros.planning_scene_monitor]: Published update collision object
+[move_group-3] [INFO] [1773115682.233130198] [move_group.moveit.moveit.ros.planning_scene_monitor]: Published update collision object
+[spawn_scene.py-6] [INFO] [1773115682.233807017] [gem_cutter_scene_spawner]: Scene objects published.
+[gem_cutter_executor.py-8] [INFO] [1773115682.565673495] [gem_cutter_executor]: Service /execute_cut created with ExecuteCut interface
+[gem_cutter_executor.py-8] [INFO] [1773115682.679951585] [gem_cutter_executor]: Waiting for MoveIt services...
+[gem_cutter_executor.py-8] [INFO] [1773115682.680472551] [gem_cutter_executor]: Gem Cutter Executor node started
+[gem_cutter_executor.py-8] [INFO] [1773115682.680914940] [gem_cutter_executor]: Service /execute_cut is ready
+[gem_cutter_executor.py-8] [INFO] [1773115682.681353280] [gem_cutter_executor]: Available cut types: round_brilliant, pear, marquise
+[gem_cutter_executor.py-8] [INFO] [1773115683.758406842] [gem_cutter_executor]: Received execute_cut request for: pear
+[gem_cutter_executor.py-8] [INFO] [1773115683.759113339] [gem_cutter_executor]: Moving to home position...
+[move_group-3] [INFO] [1773115683.784476169] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115683.784765561] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115683.793093504] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115683.793190699] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115683.793221035] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115683.793526027] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115683.793606127] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115683.793614145] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115683.793655373] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115683.793713482] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115683.794407630] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115683.794593166] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115683.808174230] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115683.808311470] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115683.808325922] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115683.808758354] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115683.808986254] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115683.809356574] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115683.809815507] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115683.809883943] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115683.809974294] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115683.812258306] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115683.812302562] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115683.812322579] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115683.812469419] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115683.812642832] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115683.812675506] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115683.812783808] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115683.812798033] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115683.912064340] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115683.913083098] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115683.942362468] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115683.952877619] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115683.956734018] [gem_cutter_executor]: Moved to home position successfully
+[gem_cutter_executor.py-8] [INFO] [1773115683.957997191] [gem_cutter_executor]: Generating toolpath for pear cut...
+[gem_cutter_executor.py-8] [INFO] [1773115683.961587456] [gem_cutter_executor]: Generated 200 waypoints
+[gem_cutter_executor.py-8] [INFO] [1773115683.964982052] [gem_cutter_executor]: Published toolpath visualization with 21 markers
+[gem_cutter_executor.py-8] [INFO] [1773115683.965606143] [gem_cutter_executor]: Moving to safe start position...
+[gem_cutter_executor.py-8] [INFO] [1773115683.972783557] [gem_cutter_executor]: Sending move goal...
+[move_group-3] [INFO] [1773115683.975375731] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115683.975746736] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1773115683.977735370] [gem_cutter_executor]: Waiting for execution to complete...
+[move_group-3] [INFO] [1773115683.982293616] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115683.982337157] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115683.982349530] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115683.982545686] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115683.982630767] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115683.982644939] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115683.982709626] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115683.982761955] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115683.983174232] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115683.983224263] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115684.193283111] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115684.193344543] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115684.193358485] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115684.194683657] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115684.194965670] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115684.195182623] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115684.195273718] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115684.195294900] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115684.195354017] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115684.202295283] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115684.202375035] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115684.202405212] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115684.202521978] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115684.202838708] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115684.202894789] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115684.203049242] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115684.203091060] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[INFO] [spawn_scene.py-6]: process has finished cleanly [pid 100733]
+[ros2_control_node-5] [INFO] [1773115685.662104443] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115685.703610072] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115685.732371321] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115685.742461608] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115685.745519844] [gem_cutter_executor]: Motion completed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115685.745943876] [gem_cutter_executor]: Planning Cartesian path...
+[gem_cutter_executor.py-8] [INFO] [1773115685.746482626] [gem_cutter_executor]: Computing Cartesian path for 200 waypoints...
+[move_group-3] [INFO] [1773115685.747270844] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[move_group-3] [ERROR] [1773115685.747325898] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-3] [INFO] [1773115685.747951584] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 200 waypoints for link 'ee_tool' using a step of 0.020000 m and jump threshold 2.000000 (in global reference frame)
+[move_group-3] [WARN] [1773115685.754042911] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115685.754088870] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115685.754490537] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 3 points (followed 0.011111% of requested trajectory)
+[gem_cutter_executor.py-8] [WARN] [1773115685.757377219] [gem_cutter_executor]: Only 0.0% of path could be planned
+[gem_cutter_executor.py-8] [INFO] [1773115685.757831741] [gem_cutter_executor]: Cartesian path planned: 0.0% (9 points)
+[gem_cutter_executor.py-8] [INFO] [1773115685.810882479] [gem_cutter_executor]: Executing planned trajectory (9 points)...
+[ros2_control_node-5] [INFO] [1773115685.811306649] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115685.811355447] [gem_cutter_controller]: Accepted new action goal
+[ros2_control_node-5] [INFO] [1773115686.532139039] [gem_cutter_controller]: Goal reached, success!
+[gem_cutter_executor.py-8] [INFO] [1773115686.562664990] [gem_cutter_executor]: Trajectory executed successfully (0.0% of path)
+[gem_cutter_executor.py-8] [INFO] [1773115686.563104429] [gem_cutter_executor]: Cutting trajectory executed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115686.568347466] [gem_cutter_executor]: Sending move goal...
+[move_group-3] [INFO] [1773115686.570730255] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115686.571011771] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115686.572475352] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115686.572572093] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115686.572592567] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115686.572883325] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115686.572972088] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115686.572984442] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115686.573076066] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115686.573133454] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115686.573755889] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115686.573889110] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1773115686.574291688] [gem_cutter_executor]: Waiting for execution to complete...
+[move_group-3] [INFO] [1773115686.848553761] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115686.848584199] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115686.848598188] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115686.850793702] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115686.851273224] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115686.851668763] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115686.851811309] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115686.851847643] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115686.852120874] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115686.853163323] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115686.853262987] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115686.853299231] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115686.853533172] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115686.853979508] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115686.854043502] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115686.854205238] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115686.854220225] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115688.562141115] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115688.605289543] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115688.632361391] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115688.633333651] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115688.637024101] [gem_cutter_executor]: Motion completed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115688.637662739] [gem_cutter_executor]: Returning to home position...
+[move_group-3] [INFO] [1773115688.644674469] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115688.644964101] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115688.654067726] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115688.654172898] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115688.654197377] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115688.654728247] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115688.654852088] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115688.654861546] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115688.654922354] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115688.654996374] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115688.655728153] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115688.655880064] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115688.663730793] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115688.663805240] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115688.663827125] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115688.664640616] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115688.664898153] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115688.665163047] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115688.665278496] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115688.665305860] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115688.665393464] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115688.672609790] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115688.672894762] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115688.672944009] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115688.673232224] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115688.673879202] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115688.674020761] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115688.674375526] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115688.674425574] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115689.872110699] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115689.874623765] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115689.902361478] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115689.902762671] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115689.907922785] [gem_cutter_executor]: Moved to home position successfully
+[gem_cutter_executor.py-8] [INFO] [1773115699.045538508] [gem_cutter_executor]: Received execute_cut request for: pear
+[gem_cutter_executor.py-8] [INFO] [1773115699.046565824] [gem_cutter_executor]: Moving to home position...
+[move_group-3] [INFO] [1773115699.059202846] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115699.059757005] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115699.062726157] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115699.062810751] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115699.062829404] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115699.063170047] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115699.063284598] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115699.063294445] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115699.063361182] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115699.063433647] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115699.063992126] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115699.064130664] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115699.076773878] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115699.076807601] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115699.076820230] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115699.076941262] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115699.077060038] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115699.077240892] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115699.077334207] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115699.077360549] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115699.077409395] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115699.083118292] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115699.083451980] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115699.083521493] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115699.083896604] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115699.084303038] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115699.084378702] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115699.084555202] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115699.084569631] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115699.202174891] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115699.235077561] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115699.262648387] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115699.263353116] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115699.266044179] [gem_cutter_executor]: Moved to home position successfully
+[gem_cutter_executor.py-8] [INFO] [1773115699.266461124] [gem_cutter_executor]: Generating toolpath for pear cut...
+[gem_cutter_executor.py-8] [INFO] [1773115699.289021194] [gem_cutter_executor]: Generated 200 waypoints
+[gem_cutter_executor.py-8] [INFO] [1773115699.290755355] [gem_cutter_executor]: Published toolpath visualization with 21 markers
+[gem_cutter_executor.py-8] [INFO] [1773115699.291100058] [gem_cutter_executor]: Moving to safe start position...
+[gem_cutter_executor.py-8] [INFO] [1773115699.295215362] [gem_cutter_executor]: Sending move goal...
+[move_group-3] [INFO] [1773115699.296898764] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115699.297246529] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1773115699.300438574] [gem_cutter_executor]: Waiting for execution to complete...
+[move_group-3] [INFO] [1773115699.302379294] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115699.302512574] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115699.302533362] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115699.302956348] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115699.303123160] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115699.303135035] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115699.303208966] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115699.303287292] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115699.303861118] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115699.303934841] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115699.673517814] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115699.673549435] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115699.673562810] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115699.674778386] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115699.675048422] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115699.675255374] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115699.675330368] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115699.675350618] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115699.675403527] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115699.682760733] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115699.682868905] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115699.682893260] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115699.683133312] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115699.683415750] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115699.683462079] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115699.683566123] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115699.683577659] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115701.242097484] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115701.284211751] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115701.312401111] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115701.312996707] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115701.317163227] [gem_cutter_executor]: Motion completed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115701.317697370] [gem_cutter_executor]: Planning Cartesian path...
+[gem_cutter_executor.py-8] [INFO] [1773115701.318614099] [gem_cutter_executor]: Computing Cartesian path for 200 waypoints...
+[move_group-3] [INFO] [1773115701.320513116] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[move_group-3] [ERROR] [1773115701.320690163] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-3] [INFO] [1773115701.321789634] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 200 waypoints for link 'ee_tool' using a step of 0.020000 m and jump threshold 2.000000 (in global reference frame)
+[move_group-3] [WARN] [1773115701.331239261] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115701.331371990] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115701.332178229] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 6 points (followed 0.055556% of requested trajectory)
+[gem_cutter_executor.py-8] [WARN] [1773115701.335657970] [gem_cutter_executor]: Only 0.1% of path could be planned
+[gem_cutter_executor.py-8] [INFO] [1773115701.336188320] [gem_cutter_executor]: Cartesian path planned: 0.1% (13 points)
+[gem_cutter_executor.py-8] [INFO] [1773115701.338824185] [gem_cutter_executor]: Executing planned trajectory (13 points)...
+[ros2_control_node-5] [INFO] [1773115701.339188379] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115701.339219117] [gem_cutter_controller]: Accepted new action goal
+[ros2_control_node-5] [INFO] [1773115702.492070391] [gem_cutter_controller]: Goal reached, success!
+[gem_cutter_executor.py-8] [INFO] [1773115702.541218279] [gem_cutter_executor]: Trajectory executed successfully (0.1% of path)
+[gem_cutter_executor.py-8] [INFO] [1773115702.541588754] [gem_cutter_executor]: Cutting trajectory executed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115702.548268689] [gem_cutter_executor]: Sending move goal...
+[move_group-3] [INFO] [1773115702.550094109] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115702.550385510] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115702.552433305] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115702.552535490] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115702.552555519] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115702.552814766] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115702.552917759] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115702.552929393] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115702.552989212] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115702.553062917] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115702.553413044] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115702.553477866] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1773115702.555467353] [gem_cutter_executor]: Waiting for execution to complete...
+[move_group-3] [INFO] [1773115703.988335323] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115703.988368553] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115703.988383112] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115703.989141806] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115703.989426191] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115703.989682048] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115703.989773557] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115703.989799269] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115703.989854780] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115703.992330192] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115703.992392099] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115703.992414329] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115703.992570377] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115703.992808692] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115703.992844023] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115703.992969586] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115703.992983988] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115705.092211466] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115705.094129929] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115705.122321542] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115705.122443005] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115705.127955453] [gem_cutter_executor]: Motion completed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115705.128898086] [gem_cutter_executor]: Returning to home position...
+[move_group-3] [INFO] [1773115705.139137572] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115705.139390488] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115705.143308259] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115705.143455405] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115705.143481015] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115705.143807799] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115705.143883588] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115705.143895244] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115705.143952616] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115705.144026625] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115705.144554760] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115705.144652993] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115705.150984565] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115705.151016829] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115705.151038102] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115705.152560119] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115705.152879901] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115705.153125057] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115705.153200560] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115705.153217268] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115705.153260775] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115705.162797395] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115705.163236151] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115705.163313249] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115705.163859565] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115705.165202877] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115705.165437662] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115705.165921270] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115705.165983982] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115707.032148799] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115707.066266109] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115707.092570636] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115707.093051050] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115707.098636526] [gem_cutter_executor]: Moved to home position successfully
+[gem_cutter_executor.py-8] [INFO] [1773115709.650498684] [gem_cutter_executor]: Received execute_cut request for: pear
+[gem_cutter_executor.py-8] [INFO] [1773115709.650847356] [gem_cutter_executor]: Moving to home position...
+[move_group-3] [INFO] [1773115709.655047437] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115709.655227299] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115709.662351469] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115709.662413216] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115709.662436868] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115709.662629527] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115709.662680543] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115709.662687380] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115709.662746000] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115709.662817909] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115709.663356839] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115709.663462617] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115709.677484029] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115709.677523228] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115709.677539668] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115709.677695969] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115709.677806351] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115709.678087046] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115709.678240918] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115709.678273916] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115709.678408456] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115709.682624163] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115709.682730068] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115709.682769548] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115709.682997454] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115709.683241402] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115709.683275679] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115709.683401378] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115709.683436952] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115709.792073152] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115709.833597946] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115709.862882261] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115709.872835004] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115709.879410196] [gem_cutter_executor]: Moved to home position successfully
+[gem_cutter_executor.py-8] [INFO] [1773115709.880239019] [gem_cutter_executor]: Generating toolpath for pear cut...
+[gem_cutter_executor.py-8] [INFO] [1773115709.882198064] [gem_cutter_executor]: Generated 200 waypoints
+[gem_cutter_executor.py-8] [INFO] [1773115709.886596585] [gem_cutter_executor]: Published toolpath visualization with 21 markers
+[gem_cutter_executor.py-8] [INFO] [1773115709.887139980] [gem_cutter_executor]: Moving to safe start position...
+[gem_cutter_executor.py-8] [INFO] [1773115709.893808867] [gem_cutter_executor]: Sending move goal...
+[move_group-3] [INFO] [1773115709.895719699] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115709.896359050] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1773115709.900650932] [gem_cutter_executor]: Waiting for execution to complete...
+[move_group-3] [INFO] [1773115709.902235288] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115709.902279366] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115709.902292432] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115709.902482749] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115709.902550269] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115709.902560063] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115709.902607690] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115709.902660365] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115709.902940011] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115709.902989531] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115710.143605343] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115710.143691125] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115710.143722485] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115710.144848126] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115710.145200004] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115710.145494811] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115710.145594297] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115710.145620574] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115710.145685342] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115710.152283171] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115710.152362220] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115710.152390204] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115710.152502547] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115710.152721830] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115710.152749548] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115710.152878147] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115710.152888183] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115711.432077583] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115711.453242542] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115711.482327727] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115711.492479508] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115711.498227987] [gem_cutter_executor]: Motion completed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115711.498620458] [gem_cutter_executor]: Planning Cartesian path...
+[gem_cutter_executor.py-8] [INFO] [1773115711.499282209] [gem_cutter_executor]: Computing Cartesian path for 200 waypoints...
+[move_group-3] [INFO] [1773115711.500329944] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[move_group-3] [ERROR] [1773115711.500398571] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-3] [INFO] [1773115711.500959488] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 200 waypoints for link 'ee_tool' using a step of 0.020000 m and jump threshold 2.000000 (in global reference frame)
+[move_group-3] [WARN] [1773115711.508669296] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115711.508735567] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115711.510402768] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 30 points (followed 0.322222% of requested trajectory)
+[gem_cutter_executor.py-8] [WARN] [1773115711.513509690] [gem_cutter_executor]: Only 0.3% of path could be planned
+[gem_cutter_executor.py-8] [INFO] [1773115711.514041149] [gem_cutter_executor]: Cartesian path planned: 0.3% (16 points)
+[gem_cutter_executor.py-8] [INFO] [1773115711.516307398] [gem_cutter_executor]: Executing planned trajectory (16 points)...
+[ros2_control_node-5] [INFO] [1773115711.516638996] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115711.516665048] [gem_cutter_controller]: Accepted new action goal
+[ros2_control_node-5] [INFO] [1773115712.922299218] [gem_cutter_controller]: Goal reached, success!
+[gem_cutter_executor.py-8] [INFO] [1773115712.968874855] [gem_cutter_executor]: Trajectory executed successfully (0.3% of path)
+[gem_cutter_executor.py-8] [INFO] [1773115712.969357948] [gem_cutter_executor]: Cutting trajectory executed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115712.976211217] [gem_cutter_executor]: Sending move goal...
+[move_group-3] [INFO] [1773115712.977719448] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115712.977979795] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115712.982244745] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115712.982285565] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115712.982297733] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115712.982451881] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115712.982509915] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115712.982520007] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115712.982564687] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115712.982615424] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115712.982873907] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115712.982920495] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1773115712.984146705] [gem_cutter_executor]: Waiting for execution to complete...
+[move_group-3] [INFO] [1773115713.062921184] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115713.062954274] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115713.062968701] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115713.064339682] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115713.064695742] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115713.064964812] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115713.065154802] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115713.065216363] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115713.065285749] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115713.072987868] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115713.073122395] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115713.073154175] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115713.073345514] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115713.073621215] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115713.073670271] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115713.073811079] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115713.073824968] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115714.582193124] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115714.624197685] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115714.652313753] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115714.653109053] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115714.662475532] [gem_cutter_executor]: Motion completed successfully
+[gem_cutter_executor.py-8] [INFO] [1773115714.662984792] [gem_cutter_executor]: Returning to home position...
+[move_group-3] [INFO] [1773115714.669037127] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1773115714.669231059] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1773115714.672562471] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1773115714.672674142] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1773115714.672700183] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1773115714.673006359] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1773115714.673105066] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1773115714.673115432] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1773115714.673170666] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1773115714.673234248] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1773115714.673654278] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1773115714.673727578] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1773115714.688742331] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1773115714.688818824] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1773115714.688845226] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1773115714.690193040] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1773115714.690534956] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1773115714.690793895] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1773115714.690922218] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115714.690954755] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115714.691142844] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1773115714.692760923] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1773115714.693005962] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115714.693046249] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1773115714.693277109] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1773115714.693668288] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1773115714.693736153] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1773115714.693852489] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1773115714.693865286] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1773115716.122143216] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1773115716.144062716] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1773115716.172415884] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1773115716.173038421] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1773115716.180137646] [gem_cutter_executor]: Moved to home position successfully

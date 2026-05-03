@@ -1,0 +1,36 @@
+# This config file is used by ros2_control
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    gem_cutter_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+joint_state_broadcaster:
+  ros__parameters:
+    joints:
+      - joint1_base_yaw
+      - joint2_shoulder_pitch
+      - joint3_elbow_pitch
+      - joint4_wrist_pitch
+      - joint5_wrist_roll
+      - joint6_tool_yaw
+
+gem_cutter_controller:
+  ros__parameters:
+    joints:
+      - joint1_base_yaw
+      - joint2_shoulder_pitch
+      - joint3_elbow_pitch
+      - joint4_wrist_pitch
+      - joint5_wrist_roll
+      - joint6_tool_yaw
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    allow_nonzero_velocity_at_trajectory_end: true

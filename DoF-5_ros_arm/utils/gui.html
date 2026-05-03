@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Robot Arm Calibration</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap');
+
+  :root {
+    --bg:     #0a0c10;
+    --panel:  #10141c;
+    --border: #1e2a3a;
+    --accent: #00d4ff;
+    --a2:     #ff6b35;
+    --green:  #00ff88;
+    --red:    #ff3b5c;
+    --yellow: #ffd166;
+    --text:   #c8d8e8;
+    --muted:  #4a6070;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: 'Rajdhani', sans-serif; font-size: 15px;
+    min-height: 100vh; overflow-x: hidden;
+  }
+  body::before {
+    content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background-image:
+      linear-gradient(rgba(0,212,255,.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,212,255,.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  #app { position: relative; z-index: 1; max-width: 1320px; margin: 0 auto; padding: 20px; }
+
+  /* ── Header ── */
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 24px; background: var(--panel);
+    border: 1px solid var(--border); border-bottom: 2px solid var(--accent);
+    margin-bottom: 18px; overflow: hidden; position: relative;
+  }
+  header::before {
+    content: ''; position: absolute; top: 0; left: -100%; right: -100%;
+    height: 1px; background: linear-gradient(90deg,transparent,var(--accent),transparent);
+    animation: scan 4s linear infinite;
+  }
+  @keyframes scan { to { left:100%; right:-200%; } }
+  .logo { font-family:'Share Tech Mono',monospace; font-size:20px; color:var(--accent); letter-spacing:3px; }
+  .logo span { color: var(--a2); }
+  .conn-status { display:flex; align-items:center; gap:10px; font-family:'Share Tech Mono',monospace; font-size:13px; }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--red); box-shadow:0 0 8px var(--red); transition:all .3s; }
+  .dot.on { background:var(--green); box-shadow:0 0 12px var(--green); animation:pulse 2s ease infinite; }
+  @keyframes pulse { 0%,100%{opacity:1}50%{opacity:.5} }
+
+  /* ── Conn bar ── */
+  .conn-bar { display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+    padding:12px 16px; background:var(--panel); border:1px solid var(--border); margin-bottom:18px; }
+  input, select {
+    background:#0d1117; border:1px solid var(--border); color:var(--text);
+    padding:7px 11px; font-family:'Share Tech Mono',monospace; font-size:13px;
+    outline:none; transition:border-color .2s;
+  }
+  input:focus, select:focus { border-color:var(--accent); }
+  .btn { padding:8px 18px; border:none; cursor:pointer;
+    font-family:'Rajdhani',sans-serif; font-weight:700; font-size:14px;
+    letter-spacing:1px; transition:all .15s; }
+  .btn-primary { background:var(--accent); color:#000; }
+  .btn-primary:hover { background:#fff; box-shadow:0 0 20px var(--accent); }
+  .btn-danger  { background:var(--red);    color:#fff; }
+  .btn-danger:hover  { box-shadow:0 0 20px var(--red); }
+  .btn-warn    { background:var(--yellow); color:#000; }
+  .btn-warn:hover    { box-shadow:0 0 20px var(--yellow); }
+  .btn-success { background:var(--green);  color:#000; }
+  .btn-success:hover { box-shadow:0 0 20px var(--green); }
+  .btn-ghost   { background:transparent; color:var(--muted); border:1px solid var(--border); }
+  .btn-ghost:hover   { border-color:var(--accent); color:var(--accent); }
+  label { color:var(--muted); font-size:13px; letter-spacing:1px; }
+
+  /* ── Spec banner ── */
+  .spec-banner {
+    background: #0b1520; border: 1px solid #1e3a50;
+    border-left: 4px solid var(--accent);
+    padding: 12px 18px; margin-bottom: 18px;
+    font-family: 'Share Tech Mono', monospace; font-size: 12px;
+    display: flex; flex-wrap: wrap; gap: 24px; color: var(--muted);
+  }
+  .spec-banner b { color: var(--accent); }
+  .spec-banner .warn { color: var(--yellow); }
+
+  /* ── Layout ── */
+  .grid { display:grid; grid-template-columns:1fr 360px; gap:18px; }
+  @media(max-width:900px){ .grid{ grid-template-columns:1fr; } }
+
+  /* ── Servo cards ── */
+  .servo-cards { display:flex; flex-direction:column; gap:14px; }
+  .servo-card {
+    background:var(--panel); border:1px solid var(--border);
+    position:relative; overflow:hidden; transition:border-color .2s;
+  }
+  .servo-card:hover { border-color:var(--accent); }
+  .servo-card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:4px; }
+  .servo-card[data-i="0"]::before { background:#00d4ff; }
+  .servo-card[data-i="1"]::before { background:#ff6b35; }
+  .servo-card[data-i="2"]::before { background:#00ff88; }
+  .servo-card[data-i="3"]::before { background:#ffd166; }
+  .servo-card[data-i="4"]::before { background:#c77dff; }
+
+  .card-header { display:flex; align-items:center; gap:12px;
+    padding:12px 18px 10px 22px; border-bottom:1px solid var(--border); }
+  .snum { font-family:'Share Tech Mono',monospace; font-size:22px; font-weight:bold; min-width:28px; }
+  .servo-card[data-i="0"] .snum { color:#00d4ff; }
+  .servo-card[data-i="1"] .snum { color:#ff6b35; }
+  .servo-card[data-i="2"] .snum { color:#00ff88; }
+  .servo-card[data-i="3"] .snum { color:#ffd166; }
+  .servo-card[data-i="4"] .snum { color:#c77dff; }
+
+  .lbl-input { flex:1; font-size:16px; font-weight:700; letter-spacing:1px;
+    background:transparent; border:1px solid transparent; padding:3px 7px; color:var(--text); }
+  .lbl-input:focus { border-color:var(--muted); background:#0d1117; }
+  .ch-badge { font-family:'Share Tech Mono',monospace; font-size:11px; color:var(--muted);
+    background:#0d1117; border:1px solid var(--border); padding:2px 8px; }
+
+  .card-body { padding:14px 18px 16px 22px; }
+
+  /* Big angle readout */
+  .ang-row { display:flex; align-items:baseline; gap:8px; margin-bottom:12px; }
+  .ang-big { font-family:'Share Tech Mono',monospace; font-size:46px; line-height:1;
+    color:var(--accent); transition:color .2s; min-width:78px; }
+  .ang-unit { font-size:18px; color:var(--muted); }
+  .us-readout { font-family:'Share Tech Mono',monospace; font-size:12px;
+    color:var(--muted); margin-left:auto; align-self:center; line-height:1.7; text-align:right; }
+  .us-readout span { display:block; }
+  .us-readout .hi { color:var(--text); font-size:14px; }
+
+  /* Main angle slider */
+  .sl-wrap { position:relative; margin-bottom:8px; }
+  .sl {
+    -webkit-appearance:none; width:100%; height:8px; outline:none; cursor:pointer;
+    border-radius:0;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--pct,50%), #1a2030 var(--pct,50%));
+  }
+  .servo-card[data-i="1"] .sl { background: linear-gradient(to right, #ff6b35 0%, #ff6b35 var(--pct,50%), #1a2030 var(--pct,50%)); }
+  .servo-card[data-i="2"] .sl { background: linear-gradient(to right, #00ff88 0%, #00ff88 var(--pct,50%), #1a2030 var(--pct,50%)); }
+  .servo-card[data-i="3"] .sl { background: linear-gradient(to right, #ffd166 0%, #ffd166 var(--pct,50%), #1a2030 var(--pct,50%)); }
+  .servo-card[data-i="4"] .sl { background: linear-gradient(to right, #c77dff 0%, #c77dff var(--pct,50%), #1a2030 var(--pct,50%)); }
+  .sl::-webkit-slider-thumb {
+    -webkit-appearance:none; width:22px; height:22px;
+    background:var(--bg); border:3px solid var(--accent); border-radius:50%;
+    cursor:pointer; transition:box-shadow .2s;
+  }
+  .sl::-webkit-slider-thumb:active { box-shadow:0 0 16px var(--accent); }
+  .sl-ticks { display:flex; justify-content:space-between;
+    font-family:'Share Tech Mono',monospace; font-size:10px; color:var(--muted); margin-bottom:14px; }
+
+  /* µs range bar */
+  .us-bar-wrap { margin-bottom:14px; }
+  .us-bar-lbl { display:flex; justify-content:space-between;
+    font-size:11px; color:var(--muted); margin-bottom:4px;
+    font-family:'Share Tech Mono',monospace; }
+  .us-bar-bg { height:10px; background:#0d1117; border:1px solid var(--border); position:relative; }
+  /* full datasheet range 500-2500 shown as background */
+  .us-bar-spec {
+    position:absolute; top:0; bottom:0;
+    left:0%; right:0%;   /* 500-2500 full range = 100% of bar */
+    background: repeating-linear-gradient(90deg, #1a2a1a 0px, #1a2a1a 2px, transparent 2px, transparent 6px);
+  }
+  .us-bar-fill {
+    position:absolute; top:0; bottom:0;
+    background:rgba(0,212,255,.18);
+    border-left:2px solid var(--green);
+    border-right:2px solid var(--red);
+    transition:all .3s;
+  }
+  .us-bar-center {
+    position:absolute; top:-2px; bottom:-2px; width:3px;
+    background:var(--yellow); transform:translateX(-50%);
+    transition:left .3s;
+  }
+  .us-bar-cursor {
+    position:absolute; top:-3px; bottom:-3px; width:3px;
+    background:white; transform:translateX(-50%);
+    box-shadow:0 0 6px white;
+    transition:left .1s;
+  }
+
+  /* Quick buttons */
+  .qbtn-row { display:flex; gap:6px; flex-wrap:wrap; margin-top:12px; margin-bottom:10px; }
+
+  /* Calibration panel */
+  .calib { background:#0d1117; border:1px solid var(--border); padding:12px 14px; margin-top:10px; }
+  .calib-title { font-size:11px; letter-spacing:2px; color:var(--muted); margin-bottom:10px; }
+  .crow { display:flex; gap:8px; align-items:center; margin-bottom:7px; flex-wrap:wrap; }
+  .crow label { min-width:72px; font-size:12px; }
+  .crow input[type=number] { width:82px; text-align:center; }
+  .crow .btn { padding:5px 12px; font-size:11px; }
+  .crow .hint { font-size:10px; color:var(--muted); font-family:'Share Tech Mono',monospace; }
+
+  /* Center slider */
+  .center-sl-wrap { margin:8px 0 4px; }
+  .center-sl {
+    -webkit-appearance:none; width:100%; height:5px; outline:none; cursor:pointer;
+    background: linear-gradient(to right, #1a2030 0%, #1a2030 var(--cpct,50%), var(--yellow) var(--cpct,50%), var(--yellow) var(--cpct,50%), #1a2030 var(--cpct,50%));
+    border-radius:0;
+  }
+  .center-sl::-webkit-slider-thumb {
+    -webkit-appearance:none; width:16px; height:16px;
+    background:var(--yellow); border:2px solid #000; border-radius:50%;
+  }
+
+  /* DOF row */
+  .dof-row { display:flex; gap:8px; align-items:center; margin-top:8px; }
+  .dof-row label { min-width:72px; font-size:12px; color:var(--muted); }
+  .dof-row select { flex:1; font-size:13px; }
+
+  /* ── Right panel ── */
+  .right-panel { display:flex; flex-direction:column; gap:16px; }
+  .pbox { background:var(--panel); border:1px solid var(--border); padding:16px; }
+  .ptitle { font-family:'Share Tech Mono',monospace; font-size:12px; letter-spacing:3px;
+    color:var(--accent); margin-bottom:14px; padding-bottom:8px; border-bottom:1px solid var(--border); }
+
+  .arm-svg { width:100%; height:230px; }
+
+  .map-tbl { width:100%; border-collapse:collapse;
+    font-family:'Share Tech Mono',monospace; font-size:11px; }
+  .map-tbl th { color:var(--muted); text-align:left; padding:3px 7px;
+    border-bottom:1px solid var(--border); font-size:10px; letter-spacing:1px; }
+  .map-tbl td { padding:4px 7px; border-bottom:1px solid #14192a; }
+  .map-tbl tr:hover td { background:#14192a; }
+
+  #log { font-family:'Share Tech Mono',monospace; font-size:11px;
+    background:#070a0e; border:1px solid var(--border);
+    height:150px; overflow-y:auto; padding:8px; }
+  .ll { padding:1px 0; }
+  .ll.log   { color:var(--muted); }
+  .ll.ack   { color:var(--green); }
+  .ll.error { color:var(--red); }
+  .ll.status{ color:#2a4060; }
+
+  .gactions { display:flex; flex-wrap:wrap; gap:8px; }
+  .export-box { background:#070a0e; border:1px solid var(--border); padding:10px;
+    font-family:'Share Tech Mono',monospace; font-size:11px; color:var(--muted);
+    white-space:pre; overflow:auto; max-height:200px; margin-top:10px; display:none; }
+
+  #toast { position:fixed; bottom:24px; right:24px; background:var(--accent);
+    color:#000; padding:10px 20px; font-weight:700; font-size:14px;
+    transform:translateY(60px); opacity:0; transition:all .3s; z-index:999; }
+  #toast.show { transform:translateY(0); opacity:1; }
+</style>
+</head>
+<body>
+<div id="app">
+
+<header>
+  <div class="logo">ROBOT<span>ARM</span> · CALIBRATION</div>
+  <div class="conn-status">
+    <div class="dot" id="dot"></div>
+    <span id="clbl">DISCONNECTED</span>
+  </div>
+</header>
+
+<!-- Connection bar -->
+<div class="conn-bar">
+  <label>WS HOST</label>
+  <input type="text" id="wshost" value="localhost" style="width:120px"/>
+  <label>PORT</label>
+  <input type="number" id="wsport" value="8765" style="width:76px"/>
+  <button class="btn btn-primary" onclick="connectWS()">CONNECT</button>
+  <button class="btn btn-ghost"   onclick="disconnectWS()">DISCONNECT</button>
+  <button class="btn btn-warn"   style="margin-left:auto" onclick="sendCmd({cmd:'center'})">CENTER ALL</button>
+  <button class="btn btn-success" onclick="sendCmd({cmd:'test_all'})">TEST ALL</button>
+  <button class="btn btn-danger"  onclick="sendCmd({cmd:'enable',state:false})">E-STOP</button>
+</div>
+
+<!-- Spec banner -->
+<div class="spec-banner">
+  <div><b>MG996R PULSE SPEC</b></div>
+  <div>Full range: <b>500 µs</b> → <b>2500 µs</b></div>
+  <div>Center (neutral): <b>1500 µs</b></div>
+  <div>PCA9685 @ 50 Hz: <b>102</b> → <b>512</b> counts</div>
+  <div class="warn">⚠ Old default (150–600 counts) = 732–2930 µs — off-spec. Use µs values here.</div>
+</div>
+
+<div class="grid">
+  <!-- LEFT -->
+  <div class="servo-cards" id="cards"></div>
+
+  <!-- RIGHT -->
+  <div class="right-panel">
+
+    <div class="pbox">
+      <div class="ptitle">■ VISUAL OVERVIEW</div>
+      <svg class="arm-svg" id="armsvg" viewBox="0 0 300 230"></svg>
+    </div>
+
+    <div class="pbox">
+      <div class="ptitle">■ DOF MAPPING</div>
+      <table class="map-tbl">
+        <thead><tr><th>#</th><th>LABEL</th><th>JOINT</th><th>MIN µs</th><th>MAX µs</th><th>CTR µs</th><th>CUR°</th></tr></thead>
+        <tbody id="maptbody"></tbody>
+      </table>
+    </div>
+
+    <div class="pbox">
+      <div class="ptitle">■ ACTIONS</div>
+      <div class="gactions">
+        <button class="btn btn-primary" onclick="exportJSON()">EXPORT JSON</button>
+        <button class="btn btn-ghost"   onclick="importJSON()">IMPORT JSON</button>
+        <button class="btn btn-ghost"   onclick="exportROSYAML()">ROS YAML</button>
+        <button class="btn btn-warn"    onclick="sendCmd({cmd:'status'})">REFRESH</button>
+      </div>
+      <div id="exportbox" class="export-box"></div>
+    </div>
+
+    <div class="pbox">
+      <div class="ptitle">■ SERIAL LOG</div>
+      <div id="log"></div>
+      <button class="btn btn-ghost" style="margin-top:8px;font-size:11px;padding:4px 12px" onclick="clearLog()">CLEAR</button>
+    </div>
+
+  </div>
+</div><!-- /grid -->
+</div><!-- /app -->
+<div id="toast"></div>
+
+<script>
+// ══════════════════════════════════════════════════════════════
+//  CONSTANTS
+// ══════════════════════════════════════════════════════════════
+const N = 5;
+const CHANNELS = [15, 14, 13, 12, 11];
+const COLORS   = ['#00d4ff','#ff6b35','#00ff88','#ffd166','#c77dff'];
+const DEF_LABELS = ['Base','Shoulder','Elbow','Wrist','Gripper'];
+const JOINT_OPTS = [
+  'Base Rotation','Shoulder Pitch','Elbow Pitch',
+  'Wrist Pitch','Wrist Roll','Gripper','Not Assigned'
+];
+
+// MG996R datasheet
+const SPEC_MIN_US  =  500;
+const SPEC_MAX_US  = 2500;
+const SPEC_CTR_US  = 1500;
+
+// Absolute hardware safety rails (never cross these)
+const HARD_MIN_US  =  400;
+const HARD_MAX_US  = 2600;
+
+// ══════════════════════════════════════════════════════════════
+//  STATE
+// ══════════════════════════════════════════════════════════════
+let servos = Array.from({length:N}, (_,i) => ({
+  id: i,
+  label:   DEF_LABELS[i],
+  joint:   JOINT_OPTS[i] || 'Not Assigned',
+  channel: CHANNELS[i],
+  minUs:   SPEC_MIN_US,
+  maxUs:   SPEC_MAX_US,
+  centerUs: SPEC_CTR_US,
+  angle:   90,
+  us:      SPEC_CTR_US,
+}));
+
+// ══════════════════════════════════════════════════════════════
+//  WEBSOCKET
+// ══════════════════════════════════════════════════════════════
+let ws = null;
+function connectWS() {
+  const url = `ws://${document.getElementById('wshost').value}:${document.getElementById('wsport').value}`;
+  if (ws) ws.close();
+  ws = new WebSocket(url);
+  ws.onopen    = () => { setConn(true);  sendCmd({cmd:'status'}); };
+  ws.onclose   = () => setConn(false);
+  ws.onerror   = () => setConn(false);
+  ws.onmessage = e  => handleMsg(JSON.parse(e.data));
+}
+function disconnectWS() { if(ws) ws.close(); ws=null; setConn(false); }
+function setConn(v) {
+  document.getElementById('dot').className  = 'dot'+(v?' on':'');
+  document.getElementById('clbl').textContent = v?'CONNECTED':'DISCONNECTED';
+}
+function sendCmd(obj) {
+  if (!ws || ws.readyState !== WebSocket.OPEN) { toast('Not connected!'); return; }
+  ws.send(JSON.stringify(obj));
+}
+
+// ══════════════════════════════════════════════════════════════
+//  MESSAGE HANDLER
+// ══════════════════════════════════════════════════════════════
+function handleMsg(msg) {
+  logLine(msg);
+  if (msg.type === 'status') {
+    msg.servos.forEach(s => {
+      const sv = servos[s.id];
+      sv.angle    = s.angle;
+      sv.us       = s.us;
+      // Only update calibration if ESP reports it (not on every move)
+      if (s.min_us  !== undefined) sv.minUs    = s.min_us;
+      if (s.max_us  !== undefined) sv.maxUs    = s.max_us;
+      if (s.center_us !== undefined) sv.centerUs = s.center_us;
+    });
+    updateAllCards();
+    updateMapping();
+    drawArm();
+  }
+}
+
+// ══════════════════════════════════════════════════════════════
+//  CARD BUILDER
+// ══════════════════════════════════════════════════════════════
+function buildCards() {
+  const wrap = document.getElementById('cards');
+  wrap.innerHTML = '';
+  servos.forEach((sv, i) => {
+    const card = document.createElement('div');
+    card.className = 'servo-card';
+    card.dataset.i = i;
+    card.id = `card${i}`;
+    card.innerHTML = `
+      <div class="card-header">
+        <div class="snum">${String(i+1).padStart(2,'0')}</div>
+        <input class="lbl-input" id="lbl${i}" value="${sv.label}" title="Click to rename"
+               onchange="servos[${i}].label=this.value; updateMapping(); drawArm()"/>
+        <div class="ch-badge">CH ${sv.channel}</div>
+      </div>
+      <div class="card-body">
+
+        <div class="ang-row">
+          <div class="ang-big" id="angbig${i}">${sv.angle}</div>
+          <div class="ang-unit">°</div>
+          <div class="us-readout">
+            <span class="hi" id="usval${i}">${sv.us} µs</span>
+            <span id="pctval${i}">${usToPct(sv,sv.us).toFixed(1)}% of range</span>
+            <span id="ctrdiff${i}">${formatCtrDiff(sv)}</span>
+          </div>
+        </div>
+
+        <!-- Angle slider -->
+        <div class="sl-wrap">
+          <input type="range" class="sl" id="sl${i}" min="0" max="180" value="${sv.angle}"
+                 style="--pct:${sv.angle/180*100}%"
+                 oninput="onSlIn(${i},+this.value)"
+                 onchange="onSlCommit(${i},+this.value)"/>
+        </div>
+        <div class="sl-ticks"><span>0°</span><span>45°</span><span>90°</span><span>135°</span><span>180°</span></div>
+
+        <!-- µs range bar -->
+        <div class="us-bar-wrap">
+          <div class="us-bar-lbl">
+            <span id="minlbl${i}">${sv.minUs} µs</span>
+            <span style="color:var(--yellow)" id="ctrlbl${i}">⊕ ${sv.centerUs} µs</span>
+            <span id="maxlbl${i}">${sv.maxUs} µs</span>
+          </div>
+          <div class="us-bar-bg" id="usbar${i}">
+            <div class="us-bar-spec"></div>
+            <div class="us-bar-fill" id="usfill${i}"></div>
+            <div class="us-bar-center" id="usctr${i}"></div>
+            <div class="us-bar-cursor" id="uscur${i}"></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--muted);font-family:'Share Tech Mono',monospace;margin-top:3px">
+            <span>← 500 µs (spec min)</span><span>2500 µs (spec max) →</span>
+          </div>
+        </div>
+
+        <!-- Quick buttons -->
+        <div class="qbtn-row">
+          <button class="btn btn-ghost" style="font-size:12px" onclick="goAngle(${i},0)">0°</button>
+          <button class="btn btn-ghost" style="font-size:12px" onclick="goCtr(${i})">⊕ CTR</button>
+          <button class="btn btn-ghost" style="font-size:12px" onclick="goAngle(${i},90)">90°</button>
+          <button class="btn btn-ghost" style="font-size:12px" onclick="goAngle(${i},180)">180°</button>
+          <button class="btn btn-warn"  style="font-size:12px;margin-left:auto" onclick="sendCmd({cmd:'test',servo:${i}})">TEST</button>
+        </div>
+
+        <!-- Calibration -->
+        <div class="calib">
+          <div class="calib-title">▸ PULSE CALIBRATION — all values in MICROSECONDS (µs)</div>
+
+          <!-- MIN -->
+          <div class="crow">
+            <label>MIN µs</label>
+            <input type="number" id="pmin${i}" value="${sv.minUs}" min="${HARD_MIN_US}" max="${HARD_MAX_US}"
+                   oninput="previewMin(${i},+this.value)"/>
+            <button class="btn btn-ghost"   onclick="goUs(${i}, +document.getElementById('pmin${i}').value)">GO</button>
+            <button class="btn btn-success" onclick="applyMin(${i})">SET MIN ✓</button>
+            <span class="hint" id="minhint${i}">${usToCounts(sv.minUs)} cts</span>
+          </div>
+
+          <!-- MAX -->
+          <div class="crow">
+            <label>MAX µs</label>
+            <input type="number" id="pmax${i}" value="${sv.maxUs}" min="${HARD_MIN_US}" max="${HARD_MAX_US}"
+                   oninput="previewMax(${i},+this.value)"/>
+            <button class="btn btn-ghost"  onclick="goUs(${i}, +document.getElementById('pmax${i}').value)">GO</button>
+            <button class="btn btn-danger" onclick="applyMax(${i})">SET MAX ✓</button>
+            <span class="hint" id="maxhint${i}">${usToCounts(sv.maxUs)} cts</span>
+          </div>
+
+          <!-- CENTER -->
+          <div class="crow">
+            <label>CENTER µs</label>
+            <input type="number" id="pctr${i}" value="${sv.centerUs}" min="${HARD_MIN_US}" max="${HARD_MAX_US}"
+                   oninput="previewCtr(${i},+this.value)"/>
+            <button class="btn btn-ghost"   onclick="goUs(${i}, +document.getElementById('pctr${i}').value)">GO</button>
+            <button class="btn btn-warn"    onclick="applyCtr(${i})">SET CTR ✓</button>
+            <span class="hint" id="ctrhint${i}">${usToCounts(sv.centerUs)} cts</span>
+          </div>
+          <div class="crow" style="margin-top:4px">
+            <label style="font-size:10px;color:var(--muted)">Drag center:</label>
+            <input type="range" class="center-sl" id="csl${i}"
+                   min="${HARD_MIN_US}" max="${HARD_MAX_US}" value="${sv.centerUs}"
+                   style="flex:1; --cpct:${(sv.centerUs-HARD_MIN_US)/(HARD_MAX_US-HARD_MIN_US)*100}%"
+                   oninput="onCslIn(${i},+this.value)"
+                   onchange="onCslCommit(${i},+this.value)"/>
+          </div>
+
+          <!-- RAW µs send -->
+          <div class="crow" style="margin-top:6px; border-top:1px solid var(--border); padding-top:8px;">
+            <label>SEND µs</label>
+            <input type="number" id="praw${i}" value="${sv.us}" min="${HARD_MIN_US}" max="${HARD_MAX_US}"/>
+            <button class="btn btn-primary" onclick="sendUs(${i})">SEND RAW</button>
+            <span class="hint" id="rawhint${i}">${usToCounts(sv.us)} cts</span>
+          </div>
+
+          <!-- DOF -->
+          <div class="dof-row">
+            <label>JOINT</label>
+            <select id="joint${i}" onchange="servos[${i}].joint=this.value; updateMapping(); drawArm()">
+              ${JOINT_OPTS.map(j=>`<option value="${j}"${sv.joint===j?' selected':''}>${j}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+
+      </div>`;
+    wrap.appendChild(card);
+  });
+}
+
+// ══════════════════════════════════════════════════════════════
+//  MATH HELPERS
+// ══════════════════════════════════════════════════════════════
+// All pulse values stored in µs. PCA9685 counts shown as reference only.
+function usToCounts(us) { return Math.round(us * 4096 / 20000); }
+function usToPct(sv, us) {
+  return ((us - sv.minUs) / (sv.maxUs - sv.minUs)) * 100;
+}
+function formatCtrDiff(sv) {
+  const diff = sv.us - sv.centerUs;
+  return diff === 0 ? 'at center' : (diff > 0 ? `+${diff}µs from ctr` : `${diff}µs from ctr`);
+}
+// Map angle → µs using two-segment linear (handles asymmetric center)
+function angleToUs(sv, angle) {
+  angle = Math.max(0, Math.min(180, angle));
+  if (angle <= 90) return Math.round(sv.minUs + (sv.centerUs - sv.minUs) * angle / 90);
+  else             return Math.round(sv.centerUs + (sv.maxUs - sv.centerUs) * (angle - 90) / 90);
+}
+
+// ══════════════════════════════════════════════════════════════
+//  CARD UPDATERS
+// ══════════════════════════════════════════════════════════════
+function updateCard(i) {
+  const sv = servos[i];
+  const g = id => document.getElementById(id);
+
+  g(`angbig${i}`).textContent = sv.angle;
+  g(`usval${i}`).textContent  = sv.us + ' µs';
+  g(`pctval${i}`).textContent = usToPct(sv,sv.us).toFixed(1) + '% of range';
+  g(`ctrdiff${i}`).textContent = formatCtrDiff(sv);
+
+  const sl = g(`sl${i}`);
+  sl.value = sv.angle;
+  sl.style.setProperty('--pct', (sv.angle/180*100)+'%');
+
+  // Update labels
+  g(`minlbl${i}`).textContent = sv.minUs + ' µs';
+  g(`maxlbl${i}`).textContent = sv.maxUs + ' µs';
+  g(`ctrlbl${i}`).textContent = '⊕ '+sv.centerUs+' µs';
+
+  // Hints
+  g(`minhint${i}`).textContent = usToCounts(sv.minUs)+' cts';
+  g(`maxhint${i}`).textContent = usToCounts(sv.maxUs)+' cts';
+  g(`ctrhint${i}`).textContent = usToCounts(sv.centerUs)+' cts';
+  g(`rawhint${i}`).textContent = usToCounts(sv.us)+' cts';
+
+  // µs bar — full bar represents HARD_MIN_US to HARD_MAX_US
+  const barRange = HARD_MAX_US - HARD_MIN_US;
+  const minPct   = (sv.minUs    - HARD_MIN_US) / barRange * 100;
+  const maxPct   = (sv.maxUs    - HARD_MIN_US) / barRange * 100;
+  const ctrPct   = (sv.centerUs - HARD_MIN_US) / barRange * 100;
+  const curPct   = (sv.us       - HARD_MIN_US) / barRange * 100;
+  g(`usfill${i}`).style.left  = minPct+'%';
+  g(`usfill${i}`).style.right = (100-maxPct)+'%';
+  g(`usctr${i}`).style.left   = ctrPct+'%';
+  g(`uscur${i}`).style.left   = curPct+'%';
+
+  // Input fields (don't overwrite if user is typing — check active element)
+  if (document.activeElement !== g(`pmin${i}`)) g(`pmin${i}`).value = sv.minUs;
+  if (document.activeElement !== g(`pmax${i}`)) g(`pmax${i}`).value = sv.maxUs;
+  if (document.activeElement !== g(`pctr${i}`)) g(`pctr${i}`).value = sv.centerUs;
+  if (document.activeElement !== g(`praw${i}`)) g(`praw${i}`).value = sv.us;
+
+  // Center slider
+  const csl = g(`csl${i}`);
+  if (document.activeElement !== csl) {
+    csl.value = sv.centerUs;
+    csl.style.setProperty('--cpct', ((sv.centerUs-HARD_MIN_US)/barRange*100)+'%');
+  }
+}
+function updateAllCards() { servos.forEach((_,i) => updateCard(i)); }
+
+// ══════════════════════════════════════════════════════════════
+//  SLIDER INTERACTIONS
+// ══════════════════════════════════════════════════════════════
+function onSlIn(i, angle) {
+  // Update display immediately, no network
+  servos[i].angle = angle;
+  servos[i].us = angleToUs(servos[i], angle);
+  updateCard(i);
+  drawArm();
+}
+function onSlCommit(i, angle) {
+  sendCmd({cmd:'smooth', servo:i, angle, speed:10});
+}
+
+function onCslIn(i, us) {
+  servos[i].centerUs = us;
+  document.getElementById(`pctr${i}`).value = us;
+  document.getElementById(`ctrhint${i}`).textContent = usToCounts(us)+' cts';
+  document.getElementById(`csl${i}`).style.setProperty('--cpct',
+    ((us-HARD_MIN_US)/(HARD_MAX_US-HARD_MIN_US)*100)+'%');
+  updateCard(i);
+}
+function onCslCommit(i, us) {
+  // Actually send to servo so you can hear/feel the center position
+  goUs(i, us);
+}
+
+// ══════════════════════════════════════════════════════════════
+//  CALIBRATION ACTIONS
+// ══════════════════════════════════════════════════════════════
+function goAngle(i, angle) { sendCmd({cmd:'smooth', servo:i, angle, speed:12}); }
+function goCtr(i)           { goUs(i, servos[i].centerUs); }
+function goUs(i, us)        {
+  us = Math.max(HARD_MIN_US, Math.min(HARD_MAX_US, us));
+  sendCmd({cmd:'set_us', servo:i, us});
+}
+
+function previewMin(i, us) {
+  document.getElementById(`minhint${i}`).textContent = usToCounts(us)+' cts';
+}
+function previewMax(i, us) {
+  document.getElementById(`maxhint${i}`).textContent = usToCounts(us)+' cts';
+}
+function previewCtr(i, us) {
+  document.getElementById(`ctrhint${i}`).textContent = usToCounts(us)+' cts';
+}
+
+function applyMin(i) {
+  const us = parseInt(document.getElementById(`pmin${i}`).value);
+  if (us >= HARD_MIN_US && us < servos[i].maxUs) {
+    servos[i].minUs = us;
+    sendCmd({cmd:'set_min', servo:i, us});
+    updateCard(i); updateMapping();
+    toast(`Servo ${i+1} MIN = ${us} µs (${usToCounts(us)} cts)`);
+  } else toast('Invalid MIN — must be < MAX and ≥ '+HARD_MIN_US);
+}
+function applyMax(i) {
+  const us = parseInt(document.getElementById(`pmax${i}`).value);
+  if (us <= HARD_MAX_US && us > servos[i].minUs) {
+    servos[i].maxUs = us;
+    sendCmd({cmd:'set_max', servo:i, us});
+    updateCard(i); updateMapping();
+    toast(`Servo ${i+1} MAX = ${us} µs (${usToCounts(us)} cts)`);
+  } else toast('Invalid MAX — must be > MIN and ≤ '+HARD_MAX_US);
+}
+function applyCtr(i) {
+  const us = parseInt(document.getElementById(`pctr${i}`).value);
+  if (us > servos[i].minUs && us < servos[i].maxUs) {
+    servos[i].centerUs = us;
+    sendCmd({cmd:'set_center', servo:i, us});
+    updateCard(i); updateMapping();
+    toast(`Servo ${i+1} CENTER = ${us} µs (${usToCounts(us)} cts)`);
+  } else toast('Center must be between MIN and MAX');
+}
+function sendUs(i) {
+  const us = parseInt(document.getElementById(`praw${i}`).value);
+  goUs(i, us);
+}
+
+// ══════════════════════════════════════════════════════════════
+//  MAPPING TABLE
+// ══════════════════════════════════════════════════════════════
+function updateMapping() {
+  document.getElementById('maptbody').innerHTML = servos.map(sv => `
+    <tr>
+      <td style="color:${COLORS[sv.id]}">${sv.id+1}</td>
+      <td>${sv.label}</td>
+      <td style="color:var(--muted)">${sv.joint}</td>
+      <td style="color:var(--green)">${sv.minUs}</td>
+      <td style="color:var(--red)">${sv.maxUs}</td>
+      <td style="color:var(--yellow)">${sv.centerUs}</td>
+      <td style="color:var(--accent)">${sv.angle}°</td>
+    </tr>`).join('');
+}
+
+// ══════════════════════════════════════════════════════════════
+//  ARM SVG
+// ══════════════════════════════════════════════════════════════
+function drawArm() {
+  const svg = document.getElementById('armsvg');
+  const cx = 150, by = 210;
+  const lens = [55,50,42,32,22];
+  let x=cx, y=by, cumA=0, out='';
+
+  // Ground + base circle
+  out += `<line x1="0" y1="${by}" x2="300" y2="${by}" stroke="#1a2030" stroke-width="1"/>`;
+  out += `<circle cx="${cx}" cy="${by}" r="20" fill="none" stroke="${COLORS[0]}" stroke-width="1.5" stroke-dasharray="4 3" opacity=".6"/>`;
+
+  const rotRad = (servos[0].angle - 90) * Math.PI / 180;
+  out += `<line x1="${cx}" y1="${by}" x2="${(cx+Math.sin(rotRad)*24).toFixed(1)}" y2="${(by-Math.abs(Math.cos(rotRad))*16).toFixed(1)}" stroke="${COLORS[0]}" stroke-width="2"/>`;
+  out += `<text x="${cx}" y="${by+20}" text-anchor="middle" font-family="Share Tech Mono" font-size="9" fill="${COLORS[0]}">${servos[0].label} ${servos[0].angle}°</text>`;
+
+  for (let i=1; i<Math.min(N, 5); i++) {
+    const seg = (servos[i].angle - 90) * Math.PI / 180;
+    cumA += seg;
+    const nx = x + Math.sin(cumA)*lens[i];
+    const ny = y - Math.cos(cumA)*lens[i];
+    out += `<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="${COLORS[i]}" stroke-width="${Math.max(2.5, 8-i*1.3)}" stroke-linecap="round"/>`;
+    out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="${COLORS[i]}"/>`;
+    out += `<text x="${nx.toFixed(1)}" y="${(ny-9).toFixed(1)}" text-anchor="middle" font-family="Share Tech Mono" font-size="9" fill="${COLORS[i]}">${servos[i].angle}°</text>`;
+    out += `<text x="${nx.toFixed(1)}" y="${(ny+15).toFixed(1)}" text-anchor="middle" font-family="Share Tech Mono" font-size="8" fill="${COLORS[i]}" opacity=".6">${servos[i].label}</text>`;
+    x=nx; y=ny;
+  }
+  out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="none" stroke="white" stroke-width="2"/>`;
+  out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2" fill="white"/>`;
+  svg.innerHTML = out;
+}
+
+// ══════════════════════════════════════════════════════════════
+//  EXPORT / IMPORT
+// ══════════════════════════════════════════════════════════════
+function exportJSON() {
+  const cfg = {
+    version:   2,
+    generated: new Date().toISOString(),
+    note:      "All pulse values in microseconds (µs). MG996R spec: 500-2500µs, center 1500µs.",
+    servos: servos.map(sv => ({
+      id:        sv.id,
+      label:     sv.label,
+      joint:     sv.joint,
+      channel:   sv.channel,
+      minUs:     sv.minUs,
+      maxUs:     sv.maxUs,
+      centerUs:  sv.centerUs,
+      // Also provide PCA9685 counts for convenience
+      minCounts:    usToCounts(sv.minUs),
+      maxCounts:    usToCounts(sv.maxUs),
+      centerCounts: usToCounts(sv.centerUs),
+    }))
+  };
+  const txt = JSON.stringify(cfg, null, 2);
+  showExport(txt);
+  navigator.clipboard.writeText(txt).then(() => toast('JSON copied to clipboard!'));
+}
+
+function exportROSYAML() {
+  let y = `# Robot Arm Servo Config — ROS\n# Generated: ${new Date().toISOString()}\n`;
+  y += `# MG996R pulse spec: 500-2500µs, center 1500µs\n\nservos:\n`;
+  servos.forEach(sv => {
+    y += `  servo_${sv.id+1}:\n`;
+    y += `    label: "${sv.label}"\n`;
+    y += `    joint: "${sv.joint}"\n`;
+    y += `    pca9685_channel: ${sv.channel}\n`;
+    y += `    pulse_min_us: ${sv.minUs}\n`;
+    y += `    pulse_max_us: ${sv.maxUs}\n`;
+    y += `    pulse_center_us: ${sv.centerUs}\n`;
+    y += `    # PCA9685 counts at 50Hz (4096/20000µs per count)\n`;
+    y += `    pulse_min_counts: ${usToCounts(sv.minUs)}\n`;
+    y += `    pulse_max_counts: ${usToCounts(sv.maxUs)}\n`;
+    y += `    pulse_center_counts: ${usToCounts(sv.centerUs)}\n`;
+    y += `    angle_min_deg: 0.0\n`;
+    y += `    angle_max_deg: 180.0\n`;
+    y += `    default_angle_deg: 90.0\n\n`;
+  });
+  showExport(y);
+  navigator.clipboard.writeText(y).then(() => toast('ROS YAML copied!'));
+}
+
+function importJSON() {
+  const raw = prompt('Paste exported JSON config:');
+  if (!raw) return;
+  try {
+    const cfg = JSON.parse(raw);
+    cfg.servos.forEach(s => {
+      if (s.id < 0 || s.id >= N) return;
+      const sv = servos[s.id];
+      sv.label    = s.label    || sv.label;
+      sv.joint    = s.joint    || sv.joint;
+      sv.minUs    = s.minUs    || sv.minUs;
+      sv.maxUs    = s.maxUs    || sv.maxUs;
+      sv.centerUs = s.centerUs || sv.centerUs;
+      document.getElementById(`lbl${s.id}`).value   = sv.label;
+      document.getElementById(`joint${s.id}`).value = sv.joint;
+      sendCmd({cmd:'set_min',    servo:s.id, us:sv.minUs});
+      sendCmd({cmd:'set_max',    servo:s.id, us:sv.maxUs});
+      sendCmd({cmd:'set_center', servo:s.id, us:sv.centerUs});
+    });
+    updateAllCards(); updateMapping(); drawArm();
+    toast('Config imported!');
+  } catch(e) { toast('Invalid JSON: '+e.message); }
+}
+
+function showExport(txt) {
+  const b = document.getElementById('exportbox');
+  b.style.display = 'block'; b.textContent = txt;
+}
+
+// ══════════════════════════════════════════════════════════════
+//  LOG
+// ══════════════════════════════════════════════════════════════
+function logLine(msg) {
+  const c = document.getElementById('log');
+  const d = document.createElement('div');
+  const t = new Date().toTimeString().slice(0,8);
+  let cls = 'll ';
+  let txt;
+  if (msg.type==='status') {
+    cls+='status';
+    txt=`${t} [STATUS] ${msg.servos.map(s=>`S${s.id+1}:${s.angle}°`).join(' ')}`;
+  } else if (msg.type==='log') {
+    cls+='log'; txt=`${t} [LOG] ${msg.msg}`;
+  } else if (msg.type==='ack') {
+    cls+='ack'; txt=`${t} [ACK] cmd=${msg.cmd}`;
+  } else if (msg.type==='error') {
+    cls+='error'; txt=`${t} [ERR] ${msg.msg}`;
+  } else { cls+='log'; txt=`${t} ${JSON.stringify(msg)}`; }
+  d.className=cls; d.textContent=txt;
+  c.appendChild(d); c.scrollTop=c.scrollHeight;
+  while(c.childElementCount>200) c.removeChild(c.firstChild);
+}
+function clearLog() { document.getElementById('log').innerHTML=''; }
+
+// ══════════════════════════════════════════════════════════════
+//  TOAST
+// ══════════════════════════════════════════════════════════════
+let toastT;
+function toast(msg) {
+  const el=document.getElementById('toast');
+  el.textContent=msg; el.classList.add('show');
+  clearTimeout(toastT);
+  toastT=setTimeout(()=>el.classList.remove('show'),2400);
+}
+
+// ══════════════════════════════════════════════════════════════
+//  INIT
+// ══════════════════════════════════════════════════════════════
+buildCards();
+updateMapping();
+drawArm();
+</script>
+</body>
+</html>

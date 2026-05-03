@@ -1,0 +1,138 @@
+<?xml version="1.0" ?>
+<sdf version="1.7">
+    <world name="gem_cutter_world">
+
+        <!-- Basic environment -->
+        <gravity>0 0 -9.81</gravity>
+
+        <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+
+        <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+
+        <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+
+        <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors" />
+
+        <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu" />
+
+        <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact" />
+
+        <!-- Light -->
+        <light name="sun" type="directional">
+            <cast_shadows>true</cast_shadows>
+            <pose>0 0 10 0 0 0</pose>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>0.2 0.2 0.2 1</specular>
+            <direction>-0.5 0.1 -1</direction>
+        </light>
+
+        <!-- Ground plane -->
+        <model name="ground_plane">
+            <static>true</static>
+            <pose>0 0 0 0 0 0</pose>
+            <link name="ground_link">
+                <collision name="collision">
+                    <geometry>
+                        <plane>
+                            <normal>0 0 1</normal>
+                            <size>10 10</size>
+                        </plane>
+                    </geometry>
+                </collision>
+                <visual name="visual">
+                    <geometry>
+                        <plane>
+                            <normal>0 0 1</normal>
+                            <size>10 10</size>
+                        </plane>
+                    </geometry>
+                    <material>
+                        <ambient>0.6 0.6 0.6 1</ambient>
+                        <diffuse>0.6 0.6 0.6 1</diffuse>
+                    </material>
+                </visual>
+            </link>
+        </model>
+
+        <!-- Faceting Machine Structure -->
+        <model name="faceting_machine">
+            <static>true</static>
+            <pose>0.22 0.18 0.05 0 0 0</pose>
+
+            <link name="machine_link">
+                <!-- Main work platform -->
+                <collision name="platform_collision">
+                    <pose>0 0 0.015 0 0 0</pose>
+                    <geometry>
+                        <box>
+                            <size>0.20 0.20 0.03</size>
+                        </box>
+                    </geometry>
+                </collision>
+                <visual name="platform_visual">
+                    <pose>0 0 0.015 0 0 0</pose>
+                    <geometry>
+                        <box>
+                            <size>0.20 0.20 0.03</size>
+                        </box>
+                    </geometry>
+                    <material>
+                        <ambient>0.3 0.3 0.3 1</ambient>
+                        <diffuse>0.4 0.4 0.4 1</diffuse>
+                    </material>
+                </visual>
+
+                <!-- Vertical mast for dop stick -->
+                <collision name="mast_collision">
+                    <pose>0 0 0.105 0 0 0</pose>
+                    <geometry>
+                        <cylinder>
+                            <radius>0.012</radius>
+                            <length>0.15</length>
+                        </cylinder>
+                    </geometry>
+                </collision>
+                <visual name="mast_visual">
+                    <pose>0 0 0.105 0 0 0</pose>
+                    <geometry>
+                        <cylinder>
+                            <radius>0.012</radius>
+                            <length>0.15</length>
+                        </cylinder>
+                    </geometry>
+                    <material>
+                        <ambient>0.5 0.5 0.5 1</ambient>
+                        <diffuse>0.6 0.6 0.6 1</diffuse>
+                    </material>
+                </visual>
+
+                <!-- Cutting wheel -->
+                <collision name="wheel_collision">
+                    <pose>0.12 0 0.06 1.5708 0 0</pose>
+                    <geometry>
+                        <cylinder>
+                            <radius>0.06</radius>
+                            <length>0.02</length>
+                        </cylinder>
+                    </geometry>
+                </collision>
+                <visual name="wheel_visual">
+                    <pose>0.12 0 0.06 1.5708 0 0</pose>
+                    <geometry>
+                        <cylinder>
+                            <radius>0.06</radius>
+                            <length>0.02</length>
+                        </cylinder>
+                    </geometry>
+                    <material>
+                        <ambient>0.2 0.2 0.2 1</ambient>
+                        <diffuse>0.3 0.3 0.3 1</diffuse>
+                        <specular>0.8 0.8 0.8 1</specular>
+                    </material>
+                </visual>
+
+            </link>
+        </model>
+
+    </world>
+</sdf>
