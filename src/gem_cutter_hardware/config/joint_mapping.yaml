@@ -1,0 +1,11 @@
+# Joint mapping configuration for gem_cutter_hardware
+# Maps ROS 2 joint names to PCA9685 PWM channels (0-15)
+# Channels 0-4 are wired bottom-to-top: base → shoulder → elbow → wrist_pitch → wrist_roll
+# This is a 5-DOF robot — no joint6
+
+joint_mapping:
+  joint1_base_yaw: 0
+  joint2_shoulder_pitch: 1
+  joint3_elbow_pitch: 2
+  joint4_wrist_pitch: 3
+  joint5_wrist_roll: 4

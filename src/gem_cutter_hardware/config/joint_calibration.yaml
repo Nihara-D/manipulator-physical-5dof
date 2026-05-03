@@ -1,0 +1,36 @@
+# Per-joint mechanical calibration for gem_cutter_hardware
+#
+# offset_deg:        Added to the joint angle (in degrees) before sending to the servo.
+#                    Use this if the servo's physical zero doesn't align with the joint's zero.
+#                    Positive offset rotates the servo in the positive direction.
+#
+# reverse_direction: Set to true if the servo rotates in the opposite direction to
+#                    what the URDF model expects.  The joint angle will be negated
+#                    before the offset is applied.
+#
+# Calibration procedure:
+#   1. Command joint to 0 rad and observe the physical arm.
+#   2. If the link is not at its expected zero pose, adjust offset_deg.
+#   3. Command a small positive angle; if the arm moves the wrong way, set reverse_direction: true.
+
+joint_calibration:
+  joint1_base_yaw:
+    offset_deg: 15.0
+    reverse_direction: false
+
+  joint2_shoulder_pitch:
+    offset_deg: 0.0
+    reverse_direction: false
+
+  joint3_elbow_pitch:
+    offset_deg: 0.0
+    reverse_direction: false
+
+  joint4_wrist_pitch:
+    offset_deg: 0.0
+    reverse_direction: true
+
+  joint5_wrist_roll:
+    offset_deg: 0.0
+    reverse_direction: true
+

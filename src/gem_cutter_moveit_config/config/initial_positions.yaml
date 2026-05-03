@@ -1,0 +1,9 @@
+# Default initial (home) positions for the 5-DOF gem_cutter_arm
+# All joints at 0 rad — URDF zero now matches the physical servo-neutral pose.
+
+initial_positions:
+  joint1_base_yaw: 0
+  joint2_shoulder_pitch: 0
+  joint3_elbow_pitch: 0
+  joint4_wrist_pitch: 0
+  joint5_wrist_roll: 0

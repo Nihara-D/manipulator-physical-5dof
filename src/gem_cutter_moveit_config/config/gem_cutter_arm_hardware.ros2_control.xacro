@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <!-- Real hardware ros2_control configuration — PCA9685 I2C driver -->
+    <xacro:macro name="gem_cutter_arm_hardware_ros2_control"
+                 params="name i2c_bus:=1 i2c_address:=0x40 pwm_frequency:=50
+                         servo_calibration_file joint_mapping_file
+                         initial_positions_file joint_calibration_file:=''">
+        <xacro:property name="initial_positions" value="${xacro.load_yaml(initial_positions_file)['initial_positions']}"/>
+
+        <ros2_control name="${name}" type="system">
+            <hardware>
+                <plugin>gem_cutter_hardware/GemCutterHardware</plugin>
+                <param name="i2c_bus">${i2c_bus}</param>
+                <param name="i2c_address">${i2c_address}</param>
+                <param name="pwm_frequency">${pwm_frequency}</param>
+                <param name="servo_calibration_file">${servo_calibration_file}</param>
+                <param name="joint_mapping_file">${joint_mapping_file}</param>
+                <param name="joint_calibration_file">${joint_calibration_file}</param>
+            </hardware>
+            <!-- 5-DOF: joints 1-5 only (joint6_tool_yaw removed) -->
+            <joint name="joint1_base_yaw">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint1_base_yaw']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <joint name="joint2_shoulder_pitch">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint2_shoulder_pitch']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <joint name="joint3_elbow_pitch">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint3_elbow_pitch']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <joint name="joint4_wrist_pitch">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint4_wrist_pitch']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <joint name="joint5_wrist_roll">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint5_wrist_roll']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+
+        </ros2_control>
+    </xacro:macro>
+</robot>

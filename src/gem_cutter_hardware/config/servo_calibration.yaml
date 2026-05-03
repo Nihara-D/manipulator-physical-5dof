@@ -1,0 +1,46 @@
+# PCA9685 per-channel servo calibration
+#
+# Values are raw PCA9685 ticks (12-bit, 0–4095), NOT microseconds.
+# Using ticks directly matches the proven calibration from the original
+# ESP32 firmware and avoids rounding errors from µs conversion.
+#
+# Angle range: -100° to +100° (200° total range, 0° = neutral)
+#
+# Mapping (matches the tested ESP32 formula):
+#   -100°  →  min_ticks  (70)
+#      0°  →  mid_ticks  (280)
+#   +100°  →  max_ticks  (490)
+#
+# These values were tested and verified on the actual hardware:
+#   #define SERVO_MIN  70
+#   #define SERVO_MID  280
+#   #define SERVO_MAX  490
+#   ticks = map(angle, -100, 100, SERVO_MIN, SERVO_MAX)
+#
+# To recalibrate a specific servo, adjust its ticks independently.
+
+servos:
+  - channel: 0       # joint1_base_yaw
+    min_ticks: 70
+    mid_ticks: 280
+    max_ticks: 490
+
+  - channel: 1       # joint2_shoulder_pitch
+    min_ticks: 70
+    mid_ticks: 280
+    max_ticks: 490
+
+  - channel: 2       # joint3_elbow_pitch
+    min_ticks: 70
+    mid_ticks: 280
+    max_ticks: 490
+
+  - channel: 3       # joint4_wrist_pitch
+    min_ticks: 70
+    mid_ticks: 280
+    max_ticks: 490
+
+  - channel: 4       # joint5_wrist_roll
+    min_ticks: 70
+    mid_ticks: 280
+    max_ticks: 490

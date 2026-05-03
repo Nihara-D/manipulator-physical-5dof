@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<library path="libgem_cutter_hardware">
+  <class name="gem_cutter_hardware/GemCutterHardware" type="gem_cutter_hardware::GemCutterHardware" base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Hardware interface for gem cutter 5-DOF manipulator.
+      Controls servos via PCA9685 PWM driver over I2C directly from the Raspberry Pi.
+    </description>
+  </class>
+</library>

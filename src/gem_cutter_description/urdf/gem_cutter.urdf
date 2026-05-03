@@ -1,0 +1,303 @@
+<?xml version="1.0"?>
+<robot name="gem_cutter_arm">
+
+  <!-- Materials kept simple and high-contrast so RViz is readable -->
+  <material name="gray">
+    <color rgba="0.75 0.75 0.75 1.0"/>
+  </material>
+  <material name="base_black">
+    <color rgba="0.40 0.40 0.40 1.0"/>
+  </material>
+  <material name="purple">
+    <color rgba="0.55 0.25 0.85 1.0"/>
+  </material>
+  <material name="light_blueish_green">
+    <color rgba="0.35 0.85 0.80 1.0"/>
+  </material>
+  <material name="green">
+    <color rgba="0.20 0.85 0.35 1.0"/>
+  </material>
+  <material name="light_blue">
+    <color rgba="0.45 0.75 1.00 1.0"/>
+  </material>
+  <material name="tool_silver">
+    <color rgba="0.82 0.82 0.88 1.0"/>
+  </material>
+  <material name="marker_red">
+    <color rgba="1.00 0.10 0.10 1.0"/>
+  </material>
+
+
+  <!-- 5-DOF Gem Cutter Arm (standalone URDF, no xacro)
+       J1-J5 are actuated; joint6_tool_yaw removed.
+       EE is rigidly mounted at the output of joint5. -->
+
+  <!-- Base plate: 9cm x 8.4cm -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0.0025" rpy="0 0 0"/>
+      <mass value="0.35"/>
+      <inertia ixx="0.0005" ixy="0" ixz="0" iyy="0.0005" iyz="0" izz="0.0008"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.0025" rpy="0 0 0"/>
+      <geometry><box size="0.09 0.084 0.005"/></geometry>
+      <material name="gray"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0025" rpy="0 0 0"/>
+      <geometry><box size="0.09 0.084 0.005"/></geometry>
+    </collision>
+  </link>
+
+  <!-- J1: base yaw -->
+  <joint name="joint1_base_yaw" type="revolute">
+    <parent link="base_link"/>
+    <child link="link1_pedestal"/>
+    <origin xyz="0 0 0.005" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.7453" upper="1.7453" effort="2.0" velocity="2.0"/>
+    <dynamics damping="0.2" friction="0.1"/>
+  </joint>
+
+  <link name="link1_pedestal">
+    <inertial>
+      <origin xyz="0 0 0.0325" rpy="0 0 0"/>
+      <mass value="0.25"/>
+      <inertia ixx="0.00025" ixy="0" ixz="0" iyy="0.00025" iyz="0" izz="0.00020"/>
+    </inertial>
+
+    <visual>
+      <origin xyz="0 0 0.0325" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.02" length="0.065"/></geometry>
+      <material name="gray"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0325" rpy="0 0 0"/>
+      <geometry><cylinder radius="0.02" length="0.065"/></geometry>
+    </collision>
+
+    <!-- Shoulder servo block -->
+    <visual>
+      <origin xyz="0 0 0.060" rpy="0 0 0"/>
+      <geometry><box size="0.055 0.030 0.045"/></geometry>
+      <material name="base_black"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.060" rpy="0 0 0"/>
+      <geometry><box size="0.055 0.030 0.045"/></geometry>
+    </collision>
+  </link>
+
+  <!-- J2: shoulder pitch -->
+  <!-- Origin rotated by old pose1 angle (-1.25 rad around Y) so that
+       joint_angle=0 corresponds to the servo-neutral / hardware-home position. -->
+  <joint name="joint2_shoulder_pitch" type="revolute">
+    <parent link="link1_pedestal"/>
+    <child link="link2_upper_arm"/>
+    <origin xyz="0 0 0.065" rpy="0 -1.25 0"/>
+    <axis xyz="0 1 0"/>
+    <!-- Limits shifted by -1.25 rad offset: old [-1.25, 1.35] → new [0.0, 2.60] -->
+    <limit lower="0.0" upper="2.60" effort="2.0" velocity="2.0"/>
+    <dynamics damping="0.25" friction="0.10"/>
+  </joint>
+
+  <link name="link2_upper_arm">
+    <inertial>
+      <origin xyz="0.055 0 0" rpy="0 0 0"/>
+      <mass value="0.22"/>
+      <inertia ixx="0.00018" ixy="0" ixz="0" iyy="0.00045" iyz="0" izz="0.00045"/>
+    </inertial>
+
+    <visual>
+      <origin xyz="0.055 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.11 0.030 0.030"/></geometry>
+      <material name="purple"/>
+    </visual>
+    <collision>
+      <origin xyz="0.055 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.11 0.030 0.030"/></geometry>
+    </collision>
+
+    <visual>
+      <origin xyz="0.015 0 0.030" rpy="0 0 0"/>
+      <geometry><box size="0.050 0.028 0.040"/></geometry>
+      <material name="purple"/>
+    </visual>
+    <collision>
+      <origin xyz="0.015 0 0.030" rpy="0 0 0"/>
+      <geometry><box size="0.050 0.028 0.040"/></geometry>
+    </collision>
+  </link>
+
+  <!-- J3: elbow pitch -->
+  <!-- Origin rotated by old pose1 angle (+1.2182 rad around Y) so that
+       joint_angle=0 corresponds to the servo-neutral / hardware-home position. -->
+  <joint name="joint3_elbow_pitch" type="revolute">
+    <parent link="link2_upper_arm"/>
+    <child link="link3_forearm"/>
+    <origin xyz="0.11 0 0" rpy="0 1.2182 0"/>
+    <axis xyz="0 1 0"/>
+    <!-- Limits shifted by +1.2182 rad offset: old [-1.7453, 1.7453] → new [-2.9635, 0.5271] -->
+    <limit lower="-2.9635" upper="0.5271" effort="2.0" velocity="2.0"/>
+    <dynamics damping="0.20" friction="0.08"/>
+  </joint>
+
+  <link name="link3_forearm">
+    <inertial>
+      <origin xyz="0.05 0 0" rpy="0 0 0"/>
+      <mass value="0.18"/>
+      <inertia ixx="0.00012" ixy="0" ixz="0" iyy="0.00028" iyz="0" izz="0.00028"/>
+    </inertial>
+
+    <visual>
+      <origin xyz="0.05 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.10 0.028 0.028"/></geometry>
+      <material name="light_blueish_green"/>
+    </visual>
+    <collision>
+      <origin xyz="0.05 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.10 0.028 0.028"/></geometry>
+    </collision>
+
+    <visual>
+      <origin xyz="0.015 0 0.030" rpy="0 0 0"/>
+      <geometry><box size="0.050 0.028 0.040"/></geometry>
+      <material name="light_blueish_green"/>
+    </visual>
+    <collision>
+      <origin xyz="0.015 0 0.030" rpy="0 0 0"/>
+      <geometry><box size="0.050 0.028 0.040"/></geometry>
+    </collision>
+  </link>
+
+  <!-- J4: wrist pitch -->
+  <!-- Origin rotated by old pose1 angle (+0.7232 rad around Y) so that
+       joint_angle=0 corresponds to the servo-neutral / hardware-home position. -->
+  <joint name="joint4_wrist_pitch" type="revolute">
+    <parent link="link3_forearm"/>
+    <child link="link4_wrist_pitch_link"/>
+    <origin xyz="0.10 0 0" rpy="0 0.7232 0"/>
+    <axis xyz="0 1 0"/>
+    <!-- Limits shifted by +0.7232 rad offset: old [-1.70, 1.70] → new [-2.4232, 0.9768] -->
+    <limit lower="-2.4232" upper="0.9768" effort="1.5" velocity="2.5"/>
+    <dynamics damping="0.15" friction="0.06"/>
+  </joint>
+
+  <link name="link4_wrist_pitch_link">
+    <inertial>
+      <origin xyz="0.02 0 0" rpy="0 0 0"/>
+      <mass value="0.10"/>
+      <inertia ixx="0.00004" ixy="0" ixz="0" iyy="0.00006" iyz="0" izz="0.00006"/>
+    </inertial>
+
+    <visual>
+      <origin xyz="0.02 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.04 0.026 0.026"/></geometry>
+      <material name="green"/>
+    </visual>
+    <collision>
+      <origin xyz="0.02 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.04 0.026 0.026"/></geometry>
+    </collision>
+  </link>
+
+  <!-- J5: wrist roll (last actuated joint) -->
+  <joint name="joint5_wrist_roll" type="revolute">
+    <parent link="link4_wrist_pitch_link"/>
+    <child link="link5_roll_body"/>
+    <origin xyz="0.04 0 0" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.7453" upper="1.7453" effort="1.0" velocity="4.0"/>
+    <dynamics damping="0.10" friction="0.05"/>
+  </joint>
+
+  <link name="link5_roll_body">
+    <inertial>
+      <origin xyz="0.015 0 0" rpy="0 0 0"/>
+      <mass value="0.09"/>
+      <inertia ixx="0.00002" ixy="0" ixz="0" iyy="0.00002" iyz="0" izz="0.000015"/>
+    </inertial>
+
+    <visual>
+      <origin xyz="0.015 0 0" rpy="0 1.5708 0"/>
+      <geometry><cylinder radius="0.015" length="0.03"/></geometry>
+      <material name="light_blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0.015 0 0" rpy="0 1.5708 0"/>
+      <geometry><cylinder radius="0.015" length="0.03"/></geometry>
+    </collision>
+
+    <!-- Offset fin so roll about X is easy to see -->
+    <visual>
+      <origin xyz="0.015 0.020 0" rpy="0 0 0"/>
+      <geometry><box size="0.010 0.040 0.006"/></geometry>
+      <material name="light_blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0.015 0.020 0" rpy="0 0 0"/>
+      <geometry><box size="0.010 0.040 0.006"/></geometry>
+    </collision>
+  </link>
+
+  <!-- Fixed connection to tool mount (was revolute joint6_tool_yaw) -->
+  <joint name="tool_fixed" type="fixed">
+    <parent link="link5_roll_body"/>
+    <child link="tool_mount"/>
+    <origin xyz="0.03 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="tool_mount">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.03"/>
+      <inertia ixx="0.000005" ixy="0" ixz="0" iyy="0.000005" iyz="0" izz="0.000005"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.01"/></geometry>
+      <material name="tool_silver"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><sphere radius="0.01"/></geometry>
+    </collision>
+  </link>
+
+  <!-- Fixed tool (cutter/screwdriver style) -->
+  <joint name="ee_fixed" type="fixed">
+    <parent link="tool_mount"/>
+    <child link="ee_tool"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="ee_tool">
+    <inertial>
+      <origin xyz="0.0165 0 0" rpy="0 0 0"/>
+      <mass value="0.05"/>
+      <inertia ixx="0.00001" ixy="0" ixz="0" iyy="0.00002" iyz="0" izz="0.00002"/>
+    </inertial>
+
+    <visual>
+      <origin xyz="0.015 0 0" rpy="0 1.5708 0"/>
+      <geometry><cylinder radius="0.004" length="0.03"/></geometry>
+      <material name="tool_silver"/>
+    </visual>
+    <collision>
+      <origin xyz="0.015 0 0" rpy="0 1.5708 0"/>
+      <geometry><cylinder radius="0.004" length="0.03"/></geometry>
+    </collision>
+
+    <visual>
+      <origin xyz="0.033 0 0" rpy="0 1.5708 0"/>
+      <geometry><cylinder radius="0.0025" length="0.006"/></geometry>
+      <material name="tool_silver"/>
+    </visual>
+    <collision>
+      <origin xyz="0.033 0 0" rpy="0 1.5708 0"/>
+      <geometry><cylinder radius="0.0025" length="0.006"/></geometry>
+    </collision>
+  </link>
+
+</robot>

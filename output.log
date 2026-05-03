@@ -1,0 +1,1141 @@
+[INFO] [launch]: All log files can be found below /home/nihara/.ros/log/2026-05-02-18-39-37-924526-ubuntuRpi-67292
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [67298]
+[INFO] [robot_state_publisher-2]: process started with pid [67299]
+[INFO] [move_group-3]: process started with pid [67300]
+[INFO] [rviz2-4]: process started with pid [67301]
+[static_transform_publisher-1] [INFO] [1777727378.616576305] [static_transform_publisher0]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'world' to 'base_link'
+[rviz2-4] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-nihara'
+[robot_state_publisher-2] [WARN] [1777727378.671216531] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1777727378.672175528] [robot_state_publisher]: Robot initialized
+[move_group-3] [INFO] [1777727378.802628131] [move_group.moveit.moveit.ros.rdf_loader]: Loaded robot model in 0.00830838 seconds
+[move_group-3] [INFO] [1777727378.802885796] [move_group.moveit.moveit.core.robot_model]: Loading robot model 'gem_cutter_arm'...
+[move_group-3] [WARN] [1777727378.812794282] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[move_group-3] [INFO] [1777727378.813006578] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link1_pedestal -1.7453 1.7453
+[move_group-3] [INFO] [1777727378.813034244] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link2_upper_arm 0 2.6
+[move_group-3] [INFO] [1777727378.813043800] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link3_forearm -2.9635 0.5271
+[move_group-3] [INFO] [1777727378.813052652] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link4_wrist_pitch_link -2.4232 0.9768
+[move_group-3] [INFO] [1777727378.813061466] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link5_roll_body -1.7453 1.7453
+[move_group-3] [INFO] [1777727378.813068096] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: Using solve type Speed
+[rviz2-4] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-nihara'
+[move_group-3] [INFO] [1777727378.886478000] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-3] [INFO] [1777727378.887226997] [move_group.moveit.moveit.ros.moveit_cpp]: Listening to 'joint_states' for joint states
+[move_group-3] [INFO] [1777727378.889831803] [move_group.moveit.moveit.ros.current_state_monitor]: Listening to joint states on topic 'joint_states'
+[move_group-3] [INFO] [1777727378.891130632] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/attached_collision_object' for attached collision objects
+[move_group-3] [INFO] [1777727378.891199077] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopping existing planning scene publisher.
+[move_group-3] [INFO] [1777727378.891743445] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopped publishing maintained planning scene.
+[move_group-3] [INFO] [1777727378.892922793] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-3] [INFO] [1777727378.894387603] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[move_group-3] [INFO] [1777727378.895376970] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/planning_scene'
+[move_group-3] [INFO] [1777727378.895441377] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting world geometry update monitor for collision objects, attached objects, octomap updates.
+[move_group-3] [INFO] [1777727378.897388871] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'collision_object'
+[move_group-3] [INFO] [1777727378.899113254] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'planning_scene_world' for planning scene world geometry
+[move_group-3] [WARN] [1777727378.900643212] [move_group.moveit.moveit.ros.occupancy_map_monitor]: Resolution not specified for Octomap. Assuming resolution = 0.1 instead
+[move_group-3] [ERROR] [1777727378.900901081] [move_group.moveit.moveit.ros.occupancy_map_monitor]: No 3D sensor plugin(s) defined for octomap updates
+[move_group-3] [INFO] [1777727378.943130645] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'OMPL'
+[move_group-3] [INFO] [1777727378.947865129] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727378.950508898] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727378.950576916] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1777727378.951088100] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1777727378.951132803] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1777727378.951206044] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1777727378.951226988] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1777727378.951255803] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1777727378.953637054] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1777727378.962952282] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1777727378.963041652] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1777727378.968868059] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1777727378.968924688] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1777727378.972375084] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1777727378.985483300] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[move_group-3] [INFO] [1777727379.003229759] [move_group.moveit.moveit.planners.pilz.command_planner]: Available plugins: pilz_industrial_motion_planner/PlanningContextLoaderCIRC pilz_industrial_motion_planner/PlanningContextLoaderLIN pilz_industrial_motion_planner/PlanningContextLoaderPTP 
+[move_group-3] [INFO] [1777727379.003310556] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderCIRC
+[move_group-3] [INFO] [1777727379.008035910] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [CIRC]
+[move_group-3] [INFO] [1777727379.008151780] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderLIN
+[move_group-3] [INFO] [1777727379.010144718] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [LIN]
+[move_group-3] [INFO] [1777727379.010219329] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderPTP
+[move_group-3] [INFO] [1777727379.011924619] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [PTP]
+[move_group-3] [INFO] [1777727379.012038156] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'Pilz Industrial Motion Planner'
+[move_group-3] [INFO] [1777727379.013823039] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727379.014079316] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727379.014115705] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1777727379.015042294] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1777727379.015089294] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1777727379.015152646] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1777727379.015169164] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1777727379.015198423] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1777727379.017006343] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1777727379.019636279] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1777727379.019691760] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1777727379.020590368] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1777727379.029441024] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'STOMP'
+[move_group-3] [INFO] [1777727379.032761069] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727379.033680899] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727379.033780973] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1777727379.036073224] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1777727379.036177891] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1777727379.036305242] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1777727379.036347705] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1777727379.036417723] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1777727379.038507068] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1777727379.042473110] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1777727379.042529018] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1777727379.044760177] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1777727379.044843769] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1777727379.047059058] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1777727379.055065994] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'CHOMP'
+[move_group-3] [INFO] [1777727379.057175506] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727379.057628560] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727379.057721541] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1777727379.059605405] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-3] [INFO] [1777727379.059660164] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1777727379.059741238] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-3] [INFO] [1777727379.059761849] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1777727379.059793719] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-3] [INFO] [1777727379.061741546] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1777727379.065230498] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-3] [INFO] [1777727379.065330331] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1777727379.066341031] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-3] [INFO] [1777727379.066392975] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1777727379.067648730] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-3] [INFO] [1777727379.255530087] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for gem_cutter_controller
+[move_group-3] [INFO] [1777727379.255960807] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1777727379.256082029] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1777727379.257129785] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Trajectory execution is managing controllers
+[move_group-3] [INFO] [1777727379.257188785] [move_group]: MoveGroup debug mode is ON
+[move_group-3] [INFO] [1777727379.317466306] [move_group.moveit.moveit.planners.pilz.move_group_sequence_action]: initialize move group sequence action
+[move_group-3] [INFO] [1777727379.326290907] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[move_group-3] [INFO] [1777727379.326707905] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[move_group-3] [INFO] [1777727379.328998564] [move_group.moveit.moveit.ros.move_group.executable]: 
+[move_group-3] 
+[move_group-3] ********************************************************
+[move_group-3] * MoveGroup using: 
+[move_group-3] *     - apply_planning_scene_service
+[move_group-3] *     - clear_octomap_service
+[move_group-3] *     - get_group_urdf
+[move_group-3] *     - load_geometry_from_file
+[move_group-3] *     - CartesianPathService
+[move_group-3] *     - execute_trajectory_action
+[move_group-3] *     - get_planning_scene_service
+[move_group-3] *     - kinematics_service
+[move_group-3] *     - move_action
+[move_group-3] *     - motion_plan_service
+[move_group-3] *     - query_planners_service
+[move_group-3] *     - state_validation_service
+[move_group-3] *     - save_geometry_to_file
+[move_group-3] *     - SequenceAction
+[move_group-3] *     - SequenceService
+[move_group-3] ********************************************************
+[move_group-3] 
+[move_group-3] [INFO] [1777727379.329119768] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context using pipeline ompl
+[move_group-3] [INFO] [1777727379.329147008] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context initialization complete
+[move_group-3] [96mLoading 'move_group/ApplyPlanningSceneService'...[0m
+[move_group-3] [96mLoading 'move_group/ClearOctomapService'...[0m
+[move_group-3] [96mLoading 'move_group/GetUrdfService'...[0m
+[move_group-3] [96mLoading 'move_group/LoadGeometryFromFileService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupCartesianPathService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupExecuteTrajectoryAction'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupGetPlanningSceneService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupKinematicsService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupMoveAction'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupPlanService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupQueryPlannersService'...[0m
+[move_group-3] [96mLoading 'move_group/MoveGroupStateValidationService'...[0m
+[move_group-3] [96mLoading 'move_group/SaveGeometryToFileService'...[0m
+[move_group-3] [96mLoading 'pilz_industrial_motion_planner/MoveGroupSequenceAction'...[0m
+[move_group-3] [96mLoading 'pilz_industrial_motion_planner/MoveGroupSequenceService'...[0m
+[move_group-3] 
+[move_group-3] [92mYou can start planning now![0m
+[move_group-3] 
+[rviz2-4] [INFO] [1777727379.487747055] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-4] [INFO] [1777727379.487870647] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[INFO] [ros2_control_node-5]: process started with pid [67382]
+[rviz2-4] [INFO] [1777727379.648896981] [rviz2]: Stereo is NOT SUPPORTED
+[ros2_control_node-5] [INFO] [1777727379.760522555] [controller_manager]: Using Steady (Monotonic) clock for triggering controller manager cycles.
+[ros2_control_node-5] [INFO] [1777727379.772698144] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[ros2_control_node-5] [INFO] [1777727379.788835701] [controller_manager]: update rate is 50 Hz
+[ros2_control_node-5] [INFO] [1777727379.788893553] [controller_manager]: Overruns handling is : enabled
+[ros2_control_node-5] [INFO] [1777727379.788908330] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[ros2_control_node-5] [WARN] [1777727379.790251882] [controller_manager]: Could not enable FIFO RT scheduling policy: with error number <1>(Operation not permitted). See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[ros2_control_node-5] [INFO] [1777727379.902151417] [controller_manager]: Received robot description from topic.
+[ros2_control_node-5] [INFO] [1777727379.913486194] [controller_manager]: Loading hardware 'GemCutterArm' 
+[ros2_control_node-5] [WARN] [1777727379.913719804] [pluginlib.ClassLoader]: given plugin name 'libgem_cutter_hardware' should be 'gem_cutter_hardware' for better portability
+[ros2_control_node-5] [INFO] [1777727379.921231057] [controller_manager]: Loaded hardware 'GemCutterArm' from plugin 'gem_cutter_hardware/GemCutterHardware'
+[ros2_control_node-5] [INFO] [1777727379.921502204] [controller_manager]: Initialize hardware 'GemCutterArm' 
+[rviz2-4] Warning: class_loader.impl: SEVERE WARNING!!! A namespace collision has occurred with plugin factory for class rviz_default_plugins::displays::InteractiveMarkerDisplay. New factory will OVERWRITE existing one. This situation occurs when libraries containing plugins are directly linked against an executable (the one running right now generating this message). Please separate plugins out into their own library or just don't link against the library and use either class_loader::ClassLoader/MultiLibraryClassLoader to open.
+[rviz2-4]          at line 321 in /opt/ros/jazzy/include/class_loader/class_loader/class_loader_core.hpp
+[ros2_control_node-5] [INFO] [1777727379.998755910] [GemCutterHardware]: Mapped joint 'joint1_base_yaw' → PCA9685 channel 0
+[ros2_control_node-5] [INFO] [1777727379.998841780] [GemCutterHardware]: Mapped joint 'joint2_shoulder_pitch' → PCA9685 channel 1
+[ros2_control_node-5] [INFO] [1777727379.998876761] [GemCutterHardware]: Mapped joint 'joint3_elbow_pitch' → PCA9685 channel 2
+[ros2_control_node-5] [INFO] [1777727379.998893076] [GemCutterHardware]: Mapped joint 'joint4_wrist_pitch' → PCA9685 channel 3
+[ros2_control_node-5] [INFO] [1777727379.998904335] [GemCutterHardware]: Mapped joint 'joint5_wrist_roll' → PCA9685 channel 4
+[ros2_control_node-5] [INFO] [1777727379.999703073] [GemCutterHardware]: Servo calibration ch 0: min=70 ticks, mid=280 ticks, max=490 ticks
+[ros2_control_node-5] [INFO] [1777727379.999785332] [GemCutterHardware]: Servo calibration ch 1: min=70 ticks, mid=280 ticks, max=490 ticks
+[ros2_control_node-5] [INFO] [1777727379.999814684] [GemCutterHardware]: Servo calibration ch 2: min=70 ticks, mid=280 ticks, max=490 ticks
+[ros2_control_node-5] [INFO] [1777727379.999835462] [GemCutterHardware]: Servo calibration ch 3: min=70 ticks, mid=280 ticks, max=490 ticks
+[ros2_control_node-5] [INFO] [1777727379.999854906] [GemCutterHardware]: Servo calibration ch 4: min=70 ticks, mid=280 ticks, max=490 ticks
+[ros2_control_node-5] [INFO] [1777727380.000845866] [GemCutterHardware]: Joint calibration 'joint1_base_yaw': offset=15.0°, reverse=false
+[ros2_control_node-5] [INFO] [1777727380.000916569] [GemCutterHardware]: Joint calibration 'joint2_shoulder_pitch': offset=0.0°, reverse=false
+[ros2_control_node-5] [INFO] [1777727380.000958792] [GemCutterHardware]: Joint calibration 'joint3_elbow_pitch': offset=0.0°, reverse=false
+[ros2_control_node-5] [INFO] [1777727380.001005477] [GemCutterHardware]: Joint calibration 'joint4_wrist_pitch': offset=0.0°, reverse=true
+[ros2_control_node-5] [INFO] [1777727380.001034291] [GemCutterHardware]: Joint calibration 'joint5_wrist_roll': offset=0.0°, reverse=true
+[ros2_control_node-5] [INFO] [1777727380.001140809] [GemCutterHardware]: Initialised with 5 joints, I2C bus 1, address 0x40, PWM 50 Hz
+[ros2_control_node-5] [INFO] [1777727380.001203624] [controller_manager]: Successful initialization of hardware 'GemCutterArm'
+[ros2_control_node-5] [INFO] [1777727380.002296843] [resource_manager]: 'configure' hardware 'GemCutterArm' 
+[ros2_control_node-5] [INFO] [1777727380.002406398] [GemCutterHardware]: Configured PCA9685 interface: /dev/i2c-1 @ 0x40, 50 Hz
+[ros2_control_node-5] [INFO] [1777727380.002433379] [resource_manager]: Successful 'configure' of hardware 'GemCutterArm'
+[ros2_control_node-5] [INFO] [1777727380.002451861] [resource_manager]: 'activate' hardware 'GemCutterArm' 
+[ros2_control_node-5] [INFO] [1777727380.002597693] [PCA9685Interface]: Opened I2C bus /dev/i2c-1, address 0x40
+[ros2_control_node-5] [INFO] [1777727380.008656525] [PCA9685Interface]: PCA9685 prescaler set to 121 for 50.0 Hz PWM
+[ros2_control_node-5] [INFO] [1777727380.019403526] [PCA9685Interface]: PCA9685 initialised: actual PWM freq 50.03 Hz, period 19988.5 us, tick 4.880 us
+[ros2_control_node-5] [INFO] [1777727380.021551316] [GemCutterHardware]: Joint 'joint1_base_yaw' → channel 0 homed to 0.00 rad (15.0 deg)
+[ros2_control_node-5] [INFO] [1777727380.022370868] [GemCutterHardware]: Joint 'joint2_shoulder_pitch' → channel 1 homed to 0.00 rad (0.0 deg)
+[ros2_control_node-5] [INFO] [1777727380.023056662] [GemCutterHardware]: Joint 'joint3_elbow_pitch' → channel 2 homed to 0.00 rad (0.0 deg)
+[ros2_control_node-5] [INFO] [1777727380.023746123] [GemCutterHardware]: Joint 'joint4_wrist_pitch' → channel 3 homed to 0.00 rad (0.0 deg)
+[ros2_control_node-5] [INFO] [1777727380.024430491] [GemCutterHardware]: Joint 'joint5_wrist_roll' → channel 4 homed to 0.00 rad (0.0 deg)
+[ros2_control_node-5] [INFO] [1777727380.524577494] [GemCutterHardware]: Hardware activated – PCA9685 driving 5 servo channels
+[ros2_control_node-5] [INFO] [1777727380.524636068] [resource_manager]: Successful 'activate' of hardware 'GemCutterArm'
+[ros2_control_node-5] [INFO] [1777727380.524790919] [controller_manager]: Registering statistics for : GemCutterArm
+[ros2_control_node-5] [INFO] [1777727380.525052585] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[INFO] [spawn_scene.py-6]: process started with pid [67406]
+[rviz2-4] [ERROR] [1777727383.135224401] [moveit_636487474.moveit.ros.motion_planning_frame]: Action server: /recognize_objects not available
+[rviz2-4] [INFO] [1777727383.206314775] [moveit_636487474.moveit.ros.motion_planning_frame]: MoveGroup namespace changed: / -> . Reloading params.
+[rviz2-4] [INFO] [1777727383.504996652] [moveit_636487474.moveit.ros.rdf_loader]: Loaded robot model in 0.207831 seconds
+[rviz2-4] [INFO] [1777727383.505210725] [moveit_636487474.moveit.core.robot_model]: Loading robot model 'gem_cutter_arm'...
+[INFO] [spawner-7]: process started with pid [67422]
+[rviz2-4] [WARN] [1777727383.559703896] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[rviz2-4] [INFO] [1777727383.560098469] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link1_pedestal -1.7453 1.7453
+[rviz2-4] [INFO] [1777727383.560143043] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link2_upper_arm 0 2.6
+[rviz2-4] [INFO] [1777727383.560165135] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link3_forearm -2.9635 0.5271
+[rviz2-4] [INFO] [1777727383.560185376] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link4_wrist_pitch_link -2.4232 0.9768
+[rviz2-4] [INFO] [1777727383.560204283] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: IK Using joint link5_roll_body -1.7453 1.7453
+[rviz2-4] [INFO] [1777727383.560229857] [trac_ik_kinematics_plugin.trac_ik_kinematics_plugin]: Using solve type Speed
+[rviz2-4] [INFO] [1777727383.670659823] [moveit_636487474.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[rviz2-4] [INFO] [1777727383.674379274] [moveit_636487474.moveit.ros.planning_scene_monitor]: Listening to '/monitored_planning_scene'
+[rviz2-4] [INFO] [1777727383.742187307] [interactive_marker_display_187651617210208]: Connected on namespace: /rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic
+[rviz2-4] [INFO] [1777727383.756226946] [moveit_636487474.moveit.ros.robot_interaction]: No active joints or end effectors found for group 'ee_group'. Make sure that kinematics.yaml is loaded in this node's namespace.
+[rviz2-4] [WARN] [1777727383.758087384] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[rviz2-4] [INFO] [1777727383.758410402] [moveit_636487474.moveit.ros.robot_interaction]: No active joints or end effectors found for group 'ee_group'. Make sure that kinematics.yaml is loaded in this node's namespace.
+[rviz2-4] [INFO] [1777727383.793502859] [moveit_636487474.moveit.ros.motion_planning_frame]: group ee_group
+[rviz2-4] [INFO] [1777727383.793617970] [moveit_636487474.moveit.ros.motion_planning_frame]: Constructing new MoveGroup connection for group 'ee_group' in namespace ''
+[rviz2-4] [INFO] [1777727383.918190907] [moveit_636487474.moveit.ros.move_group_interface]: Ready to take commands for planning group ee_group.
+[rviz2-4] [INFO] [1777727383.920216474] [moveit_636487474.moveit.ros.motion_planning_frame]: group ee_group
+[rviz2-4] [INFO] [1777727383.943226250] [interactive_marker_display_187651617210208]: Sending request for interactive markers
+[rviz2-4] [INFO] [1777727384.017954594] [interactive_marker_display_187651617210208]: Service response received for initialization
+[INFO] [gem_cutter_executor.py-8]: process started with pid [67429]
+[spawner-7] [INFO] [1777727385.351769397] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[spawn_scene.py-6] [INFO] [1777727385.595125273] [gem_cutter_scene_spawner]: Publishing collision objects in frame: world
+[move_group-3] [INFO] [1777727385.596915341] [move_group.moveit.moveit.ros.planning_scene_monitor]: Published update collision object
+[move_group-3] [INFO] [1777727385.598486577] [move_group.moveit.moveit.ros.planning_scene_monitor]: Published update collision object
+[spawn_scene.py-6] [INFO] [1777727385.599055112] [gem_cutter_scene_spawner]: Scene objects published.
+[ros2_control_node-5] [INFO] [1777727386.189892906] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[ros2_control_node-5] [INFO] [1777727386.190065535] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ros2_control_node-5] [INFO] [1777727386.215329358] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args -p use_sim_time:=False --params-file /tmp/launch_params_dn_e6vde --params-file /home/nihara/development/manipulator_physical/install/gem_cutter_moveit_config/share/gem_cutter_moveit_config/config/ros2_controllers.yaml 
+[spawner-7] [INFO] [1777727386.394716928] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2_control_node-5] [INFO] [1777727386.500091096] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[ros2_control_node-5] [INFO] [1777727386.500419539] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ros2_control_node-5] [INFO] [1777727386.676702397] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[ros2_control_node-5] [INFO] [1777727386.701826777] [controller_manager]: Successfully switched controllers!
+[spawner-7] [INFO] [1777727386.734728964] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[ros2_control_node-5] [INFO] [1777727386.743733730] [controller_manager]: Loading controller : 'gem_cutter_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[ros2_control_node-5] [INFO] [1777727386.743859730] [controller_manager]: Loading controller 'gem_cutter_controller'
+[ros2_control_node-5] [INFO] [1777727386.756525354] [controller_manager]: Controller 'gem_cutter_controller' node arguments: --ros-args -p use_sim_time:=False --params-file /tmp/launch_params_dn_e6vde --params-file /home/nihara/development/manipulator_physical/install/gem_cutter_moveit_config/share/gem_cutter_moveit_config/config/ros2_controllers.yaml 
+[spawner-7] [INFO] [1777727386.947274479] [spawner_joint_state_broadcaster]: Loaded gem_cutter_controller
+[ros2_control_node-5] [INFO] [1777727386.949094973] [controller_manager]: Configuring controller: 'gem_cutter_controller'
+[ros2_control_node-5] [INFO] [1777727386.949558786] [gem_cutter_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[ros2_control_node-5] [INFO] [1777727386.949662064] [gem_cutter_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[ros2_control_node-5] [INFO] [1777727386.949736267] [gem_cutter_controller]: Using 'splines' interpolation method.
+[ros2_control_node-5] [INFO] [1777727386.985164316] [gem_cutter_controller]: Action status changes will be monitored at 20.00 Hz.
+[ros2_control_node-5] [INFO] [1777727387.072052601] [controller_manager]: Activating controllers: [ gem_cutter_controller ]
+[ros2_control_node-5] [INFO] [1777727387.092927920] [controller_manager]: Successfully switched controllers!
+[spawner-7] [INFO] [1777727387.116086714] [spawner_joint_state_broadcaster]: Configured and activated gem_cutter_controller
+[INFO] [spawner-7]: process has finished cleanly [pid 67422]
+[INFO] [spawn_scene.py-6]: process has finished cleanly [pid 67406]
+[gem_cutter_executor.py-8] [INFO] [1777727388.060072296] [gem_cutter_executor]: Service /execute_cut ready (ExecuteCut)
+[gem_cutter_executor.py-8] [INFO] [1777727388.328494551] [gem_cutter_executor]: Gem Cutter Executor ready.
+[gem_cutter_executor.py-8] [INFO] [1777727388.329647511] [gem_cutter_executor]: Cut types: round_brilliant, pear, marquise
+[rviz2-4] [INFO] [1777727418.269708212] [moveit_636487474.moveit.ros.motion_planning_frame]: group gem_cutter
+[rviz2-4] [INFO] [1777727418.270006970] [moveit_636487474.moveit.ros.motion_planning_frame]: Constructing new MoveGroup connection for group 'gem_cutter' in namespace ''
+[rviz2-4] [INFO] [1777727418.328273407] [moveit_636487474.moveit.ros.move_group_interface]: Ready to take commands for planning group gem_cutter.
+[gem_cutter_executor.py-8] [INFO] [1777727423.230362253] [gem_cutter_executor]: execute_cut request: round_brilliant
+[move_group-3] [INFO] [1777727423.245258500] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727423.246802014] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727423.255706558] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727423.255835928] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727423.255880632] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727423.257485608] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727423.257651052] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727423.257679589] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727423.257730422] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727423.257828792] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727423.262236073] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727423.262859534] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [INFO] [1777727423.291691531] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-3] [WARN] [1777727423.291823512] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [WARN] [1777727423.291874734] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[move_group-3] [INFO] [1777727423.292367121] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-3] [INFO] [1777727423.292618991] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-3] [WARN] [1777727423.295222260] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-3] [INFO] [1777727423.296598496] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1777727423.296687311] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1777727423.296825440] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-3] [INFO] [1777727423.326606989] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-3] [INFO] [1777727423.326792137] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1777727423.326852711] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-3] [INFO] [1777727423.327802911] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to gem_cutter_controller
+[ros2_control_node-5] [INFO] [1777727423.333625225] [gem_cutter_controller]: Received new action goal
+[ros2_control_node-5] [INFO] [1777727423.333748577] [gem_cutter_controller]: Accepted new action goal
+[move_group-3] [INFO] [1777727423.336692937] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: gem_cutter_controller started execution
+[move_group-3] [INFO] [1777727423.336756419] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2_control_node-5] [INFO] [1777727423.430737717] [gem_cutter_controller]: Goal reached, success!
+[move_group-3] [INFO] [1777727423.437166733] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'gem_cutter_controller' successfully finished
+[move_group-3] [INFO] [1777727423.500303912] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-3] [INFO] [1777727423.506455892] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[gem_cutter_executor.py-8] [INFO] [1777727423.517820076] [gem_cutter_executor]: Home reached.
+[gem_cutter_executor.py-8] [INFO] [1777727423.520577956] [gem_cutter_executor]: Generating facet sequence for 'round_brilliant'...
+[gem_cutter_executor.py-8] [INFO] [1777727423.680812683] [gem_cutter_executor]: Generated 57 facets | 1797 waypoints
+[gem_cutter_executor.py-8] [INFO] [1777727423.776896364] [gem_cutter_executor]: Published toolpath (58 markers)
+[gem_cutter_executor.py-8] [INFO] [1777727423.809607793] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727423.814545517] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[gem_cutter_executor.py-8] [INFO] [1777727423.817946228] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727423.819007169] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727423.831425146] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727423.831537220] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727423.831571849] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727423.831998403] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727423.832097607] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727423.832123125] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727423.832170699] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727423.832224291] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727423.832985641] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727423.833140640] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727428.835427714] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727428.839213423] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727428.842415116] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727428.842684467] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727428.842830189] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.008529 seconds
+[move_group-3] [ERROR] [1777727428.909404135] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727428.910063132] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727428.910433853] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727428.916057650] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727428.919524342] [gem_cutter_executor]: Failed to reach safe start — continuing...
+[gem_cutter_executor.py-8] [INFO] [1777727428.922097500] [gem_cutter_executor]:   *** Tier: PAVILION ***
+[gem_cutter_executor.py-8] [INFO] [1777727429.226577193] [gem_cutter_executor]: Facet 1/57: pavilion_main_1 [pavilion] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727429.230232940] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727429.232396507] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727429.233093838] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727429.235946291] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727429.263352144] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727429.263469663] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727429.263504292] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727429.263840421] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727429.263916272] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727429.263940939] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727429.264013402] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727429.264166642] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727429.264791547] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727429.267583093] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727434.268151306] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727434.273122085] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727434.273480603] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727434.277244720] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727434.278313809] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010514 seconds
+[move_group-3] [ERROR] [1777727434.319122581] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727434.319327784] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727434.319409469] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727434.337343428] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727434.345700011] [gem_cutter_executor]:   Approach failed for pavilion_main_1 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727434.386372765] [gem_cutter_executor]: Facet 2/57: pavilion_main_2 [pavilion] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727434.402441989] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727434.406324347] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727434.409207374] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727434.419133934] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727434.420093486] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727434.420140875] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727434.420455133] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727434.421846777] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727434.421884888] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[gem_cutter_executor.py-8] [INFO] [1777727434.421785999] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727434.421955721] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727434.423300772] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727434.426479965] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727434.428298737] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727439.428658823] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727439.429878393] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727439.433723807] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727439.438230718] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727439.438910623] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.009620 seconds
+[move_group-3] [ERROR] [1777727439.483189031] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727439.483452549] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727439.483561493] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727439.489731047] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727439.495658046] [gem_cutter_executor]:   Approach failed for pavilion_main_2 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727439.513654930] [gem_cutter_executor]: Facet 3/57: pavilion_main_3 [pavilion] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727439.521571163] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727439.525245170] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727439.527237700] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727439.531791407] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727439.531936129] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727439.531983184] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727439.534524639] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727439.534627379] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727439.534649731] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727439.534704842] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727439.534764471] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727439.535255470] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727439.535378340] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727439.537042890] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727444.536632390] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727444.541227874] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727444.541489447] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727444.542813369] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727444.542961109] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.007453 seconds
+[move_group-3] [ERROR] [1777727444.591676707] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727444.591848484] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727444.591922854] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727444.603895722] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727444.607411747] [gem_cutter_executor]:   Approach failed for pavilion_main_3 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727444.618489988] [gem_cutter_executor]: Facet 4/57: pavilion_main_4 [pavilion] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727444.621654330] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727444.625695112] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727444.626504814] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727444.632021332] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727444.632126850] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727444.632161387] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[gem_cutter_executor.py-8] [INFO] [1777727444.632098943] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727444.632583830] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727444.632666089] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727444.632691941] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727444.632743589] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727444.632804089] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727444.633306384] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727444.633444605] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727449.636767244] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727449.637788945] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727449.638003277] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727449.638204814] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727449.644376478] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010764 seconds
+[move_group-3] [ERROR] [1777727449.696795175] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727449.697321673] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727449.697432784] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727449.704081039] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727449.705753145] [gem_cutter_executor]:   Approach failed for pavilion_main_4 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727449.719759636] [gem_cutter_executor]: Facet 5/57: pavilion_main_5 [pavilion] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727449.733327165] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727449.736291395] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727449.739128645] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727449.750694088] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727449.753333876] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727449.753446820] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727449.753488301] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727449.753842708] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727449.753933170] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727449.753962911] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727449.754053892] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727449.754151966] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727449.754801741] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727449.754986537] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727454.761991056] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727454.764526214] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727454.764852343] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727454.765217212] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727454.765500581] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010340 seconds
+[move_group-3] [ERROR] [1777727454.816700671] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727454.817145132] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727454.817268558] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727454.829954034] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727454.833128950] [gem_cutter_executor]:   Approach failed for pavilion_main_5 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727454.846271776] [gem_cutter_executor]: Facet 6/57: pavilion_main_6 [pavilion] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727454.854079843] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727454.857004296] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727454.858392495] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727454.868375648] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727454.874302517] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727454.874440664] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727454.874495257] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727454.876445213] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727454.876563731] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727454.876595509] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727454.876875434] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727454.877002193] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727454.880154238] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727454.880383589] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727459.881128595] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727459.883059737] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727459.883395347] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727459.887143316] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727459.888037054] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.007455 seconds
+[move_group-3] [ERROR] [1777727459.930613727] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727459.932858460] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727459.932997219] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727459.944248200] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727459.948125280] [gem_cutter_executor]:   Approach failed for pavilion_main_6 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727459.963079101] [gem_cutter_executor]: Facet 7/57: pavilion_main_7 [pavilion] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727459.967529216] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727459.969580468] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727459.970736446] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727459.972002182] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727459.972113349] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727459.972445237] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727459.972867957] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727459.972943216] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727459.972992587] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727459.973053883] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727459.973115364] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727459.973596936] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727459.973721788] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727459.975901595] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727464.980586795] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727464.980864072] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727464.983638044] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727464.994037861] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727464.996144762] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.022296 seconds
+[move_group-3] [ERROR] [1777727465.037050460] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727465.037253422] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727465.037329570] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727465.050108064] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727465.056249711] [gem_cutter_executor]:   Approach failed for pavilion_main_7 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727465.069938165] [gem_cutter_executor]: Facet 8/57: pavilion_main_8 [pavilion] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727465.076919179] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727465.080422871] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727465.082630179] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727465.090928059] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727465.092556424] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727465.092666979] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727465.092710553] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727465.094935786] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727465.095153360] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727465.095205619] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727465.095307915] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727465.095425359] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727465.096079375] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727465.099351920] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727470.101671112] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727470.101965203] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727470.102143962] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727470.108452849] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727470.108692977] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.008916 seconds
+[move_group-3] [ERROR] [1777727470.165063179] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727470.165321530] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727470.165471326] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727470.173558818] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727470.175155035] [gem_cutter_executor]:   Approach failed for pavilion_main_8 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727470.183777580] [gem_cutter_executor]: Facet 9/57: lower_girdle_1 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727470.186750293] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727470.188332824] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727470.188992433] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727470.204246142] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727470.212153745] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727470.212448411] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727470.212585207] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727470.216472583] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727470.216628731] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727470.217121785] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727470.217559042] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727470.218441336] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727470.220235404] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727470.220576347] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727475.225310145] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727475.225659459] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727475.225890273] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727475.228940800] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727475.233060083] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.012186 seconds
+[move_group-3] [ERROR] [1777727475.282465974] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727475.282698677] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727475.282803788] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727475.292954032] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727475.295336580] [gem_cutter_executor]:   Approach failed for lower_girdle_1 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727475.309672755] [gem_cutter_executor]: Facet 10/57: lower_girdle_2 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727475.316480269] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727475.318765632] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727475.320956569] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727475.326928457] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727475.337226886] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727475.337409829] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727475.337462051] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727475.337800902] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727475.337886050] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727475.337916661] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727475.337992735] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727475.338072809] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727475.338759158] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727475.338947121] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727480.342831388] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727480.347114281] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727480.347367113] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727480.347460743] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727480.349249089] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010091 seconds
+[move_group-3] [ERROR] [1777727480.400550289] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727480.400857825] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727480.400940769] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727480.407169137] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727480.414379558] [gem_cutter_executor]:   Approach failed for lower_girdle_2 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727480.430759522] [gem_cutter_executor]: Facet 11/57: lower_girdle_3 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727480.436243023] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727480.440626286] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727480.446042435] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727480.453464743] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727480.454858479] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727480.454990072] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727480.455529848] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727480.455632162] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727480.455662458] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727480.455723162] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727480.455796884] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727480.456387474] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727480.456573585] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727480.461256292] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727485.462236794] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727485.462640663] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727485.464386935] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727485.464920618] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727485.465901652] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.009142 seconds
+[move_group-3] [ERROR] [1777727485.516177744] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727485.516420596] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727485.516527910] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727485.526374266] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727485.528726147] [gem_cutter_executor]:   Approach failed for lower_girdle_3 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727485.545820072] [gem_cutter_executor]: Facet 12/57: lower_girdle_4 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727485.551217999] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727485.559740508] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727485.560325061] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727485.571589857] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727485.571722023] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727485.571756246] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727485.572098800] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727485.572193244] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727485.572218170] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727485.572264873] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727485.572334873] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727485.572850242] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727485.573002501] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727485.577326875] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727490.573650266] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727490.573853228] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727490.574069209] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727490.578465361] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727490.578683972] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.005547 seconds
+[move_group-3] [ERROR] [1777727490.635167155] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727490.635462969] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727490.635547728] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727490.645029863] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727490.646759116] [gem_cutter_executor]:   Approach failed for lower_girdle_4 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727490.656201307] [gem_cutter_executor]: Facet 13/57: lower_girdle_5 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727490.660064887] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727490.661797363] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727490.663311358] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727490.673356417] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727490.676844850] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727490.676956516] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727490.677005924] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727490.677306293] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727490.677364311] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727490.677384108] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727490.677424126] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727490.677473867] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727490.677990383] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727490.680349672] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727495.680564756] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727495.685225593] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727495.687089050] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727495.688877044] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727495.689180413] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.008606 seconds
+[move_group-3] [ERROR] [1777727495.726907936] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727495.727183584] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727495.727290416] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727495.740722576] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727495.745523745] [gem_cutter_executor]:   Approach failed for lower_girdle_5 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727495.765418105] [gem_cutter_executor]: Facet 14/57: lower_girdle_6 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727495.771727232] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727495.776023755] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727495.780241482] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727495.785418946] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727495.792396442] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727495.792541386] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727495.792580182] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727495.793753493] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727495.793841770] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727495.793864437] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727495.793915881] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727495.793990288] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727495.794494749] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727495.794625934] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727500.795153391] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727500.799847913] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727500.803398290] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727500.803698289] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727500.804136306] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.009366 seconds
+[move_group-3] [ERROR] [1777727500.867762058] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727500.869270257] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727500.869439312] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727500.880416164] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727500.882868119] [gem_cutter_executor]:   Approach failed for lower_girdle_6 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727500.900989818] [gem_cutter_executor]: Facet 15/57: lower_girdle_7 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727500.907424167] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727500.909747678] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727500.910606324] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727500.911706431] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727500.911791820] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727500.911819301] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727500.913795887] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727500.913894516] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727500.913923146] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727500.913995238] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727500.914060534] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727500.914579088] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727500.914708921] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727500.922516543] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727505.915157696] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727505.916965597] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727505.917184652] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727505.927089045] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727505.927418915] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.012577 seconds
+[move_group-3] [ERROR] [1777727505.966900821] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727505.967710578] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727505.967792392] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727505.978018414] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727505.980726572] [gem_cutter_executor]:   Approach failed for lower_girdle_7 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727505.990129337] [gem_cutter_executor]: Facet 16/57: lower_girdle_8 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727505.995671374] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727506.001450484] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727506.001866816] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727506.013700036] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727506.013810147] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727506.013843517] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727506.016519175] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727506.016635490] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727506.016673249] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727506.016744489] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727506.016828508] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727506.017473431] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727506.017635301] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727506.025869181] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727511.017716636] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727511.017991505] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727511.018251819] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727511.019897925] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727511.020139609] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.002339 seconds
+[move_group-3] [ERROR] [1777727511.095118120] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727511.095361675] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727511.095448064] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727511.107946078] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727511.113006598] [gem_cutter_executor]:   Approach failed for lower_girdle_8 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727511.136193818] [gem_cutter_executor]: Facet 17/57: lower_girdle_9 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727511.158840743] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727511.171776644] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727511.179805025] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727511.192849593] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727511.192989722] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727511.193035815] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727511.193400443] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727511.193497887] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727511.193535109] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727511.193606035] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727511.193697572] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727511.194349866] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727511.194546865] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727511.239852826] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727516.196243123] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727516.196910991] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727516.197115454] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727516.202344029] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727516.202601917] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.007865 seconds
+[move_group-3] [ERROR] [1777727516.276022044] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727516.276270210] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727516.276376284] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727516.283566297] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727516.286252233] [gem_cutter_executor]:   Approach failed for lower_girdle_9 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727516.302113477] [gem_cutter_executor]: Facet 18/57: lower_girdle_10 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727516.310163783] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727516.312674034] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727516.315129859] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727516.324874068] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727516.334486295] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727516.334640573] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727516.334678906] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727516.335704106] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727516.335798884] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727516.335824772] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727516.335874346] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727516.335926179] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727516.337540304] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727516.338581393] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727521.346088949] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727521.347778055] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727521.348631571] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727521.348872292] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727521.349104847] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.009369 seconds
+[move_group-3] [ERROR] [1777727521.401519859] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727521.401756969] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727521.401859283] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727521.409352518] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727521.412353156] [gem_cutter_executor]:   Approach failed for lower_girdle_10 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727521.427231996] [gem_cutter_executor]: Facet 19/57: lower_girdle_11 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727521.432231627] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727521.434785952] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727521.435342913] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727521.447441558] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727521.460431923] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727521.460705552] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727521.460754829] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727521.461194531] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727521.461289920] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727521.461339253] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727521.461421475] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727521.461498512] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727521.467070253] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727521.467318252] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727526.469773939] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727526.472053580] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727526.477184563] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727526.477636821] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727526.477872079] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010250 seconds
+[move_group-3] [ERROR] [1777727526.508447404] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727526.508689884] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727526.508793754] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727526.523181855] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727526.529804370] [gem_cutter_executor]:   Approach failed for lower_girdle_11 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727526.547325757] [gem_cutter_executor]: Facet 20/57: lower_girdle_12 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727526.555751914] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727526.564455330] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727526.567078784] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727526.574227242] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727526.574371908] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727526.574420426] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727526.574722092] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727526.574814443] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727526.574845647] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727526.574905443] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727526.575005035] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727526.575669626] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727526.575839829] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727526.588614750] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727531.582944004] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727531.591503383] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727531.591804548] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727531.592005696] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727531.592296750] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.016260 seconds
+[move_group-3] [ERROR] [1777727531.638405450] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727531.638651301] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727531.638758448] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727531.646626589] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727531.650051170] [gem_cutter_executor]:   Approach failed for lower_girdle_12 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727531.663737070] [gem_cutter_executor]: Facet 21/57: lower_girdle_13 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727531.668990293] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727531.671760376] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727531.672177579] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727531.683766263] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727531.694765541] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727531.694955577] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727531.695020633] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727531.695924537] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727531.696063685] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727531.696101351] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727531.696495054] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727531.696598239] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727531.697539273] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727531.698319122] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727536.703223621] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727536.705877372] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727536.706677054] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727536.706872554] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727536.707067923] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.008540 seconds
+[move_group-3] [ERROR] [1777727536.782204156] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727536.782595099] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727536.782766025] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727536.791777273] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727536.793722322] [gem_cutter_executor]:   Approach failed for lower_girdle_13 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727536.814123366] [gem_cutter_executor]: Facet 22/57: lower_girdle_14 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727536.818884572] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727536.823919926] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727536.827115786] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727536.836562402] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727536.836692772] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727536.836740513] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727536.837274233] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727536.837547251] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727536.837604917] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727536.837744713] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727536.837963398] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727536.839021302] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727536.840213724] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727536.853238588] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727541.840708055] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727541.844353062] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727541.845691113] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727541.849678637] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727541.851289798] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010633 seconds
+[move_group-3] [ERROR] [1777727541.907274631] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727541.907479168] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727541.907551371] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727541.920733476] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727541.924727111] [gem_cutter_executor]:   Approach failed for lower_girdle_14 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727541.941752777] [gem_cutter_executor]: Facet 23/57: lower_girdle_15 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727541.950914876] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727541.957018671] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727541.959276682] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727541.976151644] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727541.976307385] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727541.976360384] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727541.976772865] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727541.976867475] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727541.976902457] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727541.976990716] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727541.977103623] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727541.978041638] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727541.978241100] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727541.985132078] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727546.981428722] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727546.981772406] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727546.981949146] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727546.984589452] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727546.984842970] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.006418 seconds
+[move_group-3] [ERROR] [1777727547.037103168] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727547.037604351] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727547.037790276] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727547.048032557] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727547.051473768] [gem_cutter_executor]:   Approach failed for lower_girdle_15 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727547.066716792] [gem_cutter_executor]: Facet 24/57: lower_girdle_16 [pavilion] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727547.070950630] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727547.074913876] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727547.076694315] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727547.088991033] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727547.093569277] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727547.094045202] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727547.095264049] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727547.096711785] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727547.096913137] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727547.096963988] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727547.097084006] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727547.097241969] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727547.098230262] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727547.098528779] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727552.102442772] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727552.105124337] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727552.108010827] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727552.108367956] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727552.109050546] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010204 seconds
+[move_group-3] [ERROR] [1777727552.136537048] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727552.139856648] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727552.140141980] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727552.162795628] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727552.165823803] [gem_cutter_executor]:   Approach failed for lower_girdle_16 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727552.180475421] [gem_cutter_executor]:   *** Tier: CROWN ***
+[gem_cutter_executor.py-8] [INFO] [1777727552.489680343] [gem_cutter_executor]: Facet 25/57: crown_main_1 [crown] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727552.501415360] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727552.509302278] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727552.511235402] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727552.530642671] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727552.540267084] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727552.540451435] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727552.540494768] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727552.540903026] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727552.541029618] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727552.541069340] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727552.541145692] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727552.541238765] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727552.545438418] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727552.545698491] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727557.548274324] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727557.553052660] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727557.554228138] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727557.554615840] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727557.554856784] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.008972 seconds
+[move_group-3] [ERROR] [1777727557.605946356] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727557.607690591] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727557.607869739] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727557.623825204] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727557.626750621] [gem_cutter_executor]:   Approach failed for crown_main_1 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727557.644052156] [gem_cutter_executor]: Facet 26/57: crown_main_2 [crown] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727557.650689227] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727557.662376781] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727557.664384626] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727557.677605934] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727557.677704471] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727557.677730822] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727557.678051618] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727557.678114080] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727557.678133599] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727557.678171580] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727557.678223302] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727557.678693616] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727557.678812726] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727557.688987230] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727562.684496014] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727562.684760273] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727562.684911421] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727562.689108740] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727562.692185156] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.013213 seconds
+[move_group-3] [ERROR] [1777727562.736127214] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727562.736334084] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727562.736411417] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727562.744884204] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727562.747136048] [gem_cutter_executor]:   Approach failed for crown_main_2 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727562.760450189] [gem_cutter_executor]: Facet 27/57: crown_main_3 [crown] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727562.766913446] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727562.771364616] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727562.772869315] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727562.788114839] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727562.794210800] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727562.794314744] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727562.794351948] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727562.796601403] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727562.796784588] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727562.796827754] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727562.796921550] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727562.797080328] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727562.800899871] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727562.801219166] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727567.804730093] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727567.809225338] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727567.809521281] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727567.809715225] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727567.809873428] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.008417 seconds
+[move_group-3] [ERROR] [1777727567.856734199] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727567.856944588] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727567.857051809] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727567.875617730] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727567.877844889] [gem_cutter_executor]:   Approach failed for crown_main_3 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727567.896606771] [gem_cutter_executor]: Facet 28/57: crown_main_4 [crown] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727567.907742438] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727567.911910850] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727567.915322265] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727567.929119738] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727567.934120944] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727567.934238665] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727567.934275536] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727567.937299415] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727567.937455988] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727567.937500414] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727567.937613080] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727567.937859783] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727567.942162269] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727567.942383805] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727572.944184204] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727572.951830697] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727572.952173381] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727572.952385807] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727572.952591658] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010035 seconds
+[move_group-3] [ERROR] [1777727573.007258236] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727573.007496643] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727573.007605106] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727573.019183456] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727573.021679115] [gem_cutter_executor]:   Approach failed for crown_main_4 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727573.042434602] [gem_cutter_executor]: Facet 29/57: crown_main_5 [crown] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727573.054617561] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727573.059261361] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727573.062467517] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727573.079912107] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727573.080853790] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727573.081100863] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727573.081155511] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727573.081557806] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727573.081649250] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727573.081679657] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727573.081744620] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727573.081841286] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727573.088878282] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727573.089128244] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727578.096515053] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727578.097800863] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727578.098109288] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727578.100205022] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727578.101199167] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.010674 seconds
+[move_group-3] [ERROR] [1777727578.139923687] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727578.140583166] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727578.141396960] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727578.157371648] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727578.163045148] [gem_cutter_executor]:   Approach failed for crown_main_5 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727578.186693847] [gem_cutter_executor]: Facet 30/57: crown_main_6 [crown] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727578.193199770] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727578.198223309] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727578.199052825] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727578.211722376] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727578.212769409] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727578.212807872] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727578.214506311] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727578.215641548] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727578.216071213] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727578.216344546] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727578.216415879] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[gem_cutter_executor.py-8] [INFO] [1777727578.215775733] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727578.219340776] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727578.219523517] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727583.223405562] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727583.223784764] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727583.224041819] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727583.226307774] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727583.233880064] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.012136 seconds
+[move_group-3] [ERROR] [1777727583.276814941] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727583.277152236] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727583.277280273] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727583.285797004] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727583.288514643] [gem_cutter_executor]:   Approach failed for crown_main_6 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727583.307626580] [gem_cutter_executor]: Facet 31/57: crown_main_7 [crown] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727583.313622171] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727583.317350418] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727583.318053194] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727583.331429798] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727583.331522242] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727583.331550834] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727583.331823574] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727583.331886629] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727583.331907074] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727583.331947777] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727583.332016907] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727583.332453165] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727583.332566553] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727583.332543090] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [ERROR] [1777727588.332753650] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727588.337532060] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727588.337786115] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727588.337993059] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727588.350063556] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.017336 seconds
+[move_group-3] [ERROR] [1777727588.383127132] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727588.383513131] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727588.383662778] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727588.399322523] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727588.402016273] [gem_cutter_executor]:   Approach failed for crown_main_7 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727588.416337226] [gem_cutter_executor]: Facet 32/57: crown_main_8 [crown] (37 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727588.422551946] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727588.426630322] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727588.431052974] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[gem_cutter_executor.py-8] [INFO] [1777727588.448235269] [gem_cutter_executor]:   Waiting for execution...
+[move_group-3] [INFO] [1777727588.451644832] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727588.451764831] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727588.451802590] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727588.452053478] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727588.452162737] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727588.452203719] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727588.452283718] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727588.452359681] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727588.453056605] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727588.453258326] [move_group]: Calling Planner 'OMPL'
+[move_group-3] [ERROR] [1777727593.453724962] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727593.458262373] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727593.458516872] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [ERROR] [1777727593.462893506] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/geometric/planners/rrt/src/RRTConnect.cpp:265 - gem_cutter/gem_cutter: Unable to sample any valid states for goal tree
+[move_group-3] [WARN] [1777727593.463259467] [move_group.moveit.moveit.planners.ompl.planner_manager]: ./src/ompl/tools/multiplan/src/ParallelPlan.cpp:138 - ParallelPlan::solve(): Unable to find solution by any of the threads in 5.009796 seconds
+[move_group-3] [ERROR] [1777727593.496051952] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Unable to solve the planning problem
+[move_group-3] [ERROR] [1777727593.496316877] [move_group]: Planner 'OMPL' failed with error code FAILURE
+[move_group-3] [INFO] [1777727593.496433191] [move_group.moveit.moveit.ros.move_group.move_action]: FAILURE
+[gem_cutter_executor.py-8] [ERROR] [1777727593.517953046] [gem_cutter_executor]:   Motion failed: 99999
+[gem_cutter_executor.py-8] [WARN] [1777727593.520408056] [gem_cutter_executor]:   Approach failed for crown_main_8 — skipping.
+[gem_cutter_executor.py-8] [INFO] [1777727593.544589514] [gem_cutter_executor]: Facet 33/57: star_1 [crown] (29 wps)
+[gem_cutter_executor.py-8] [INFO] [1777727593.554689554] [gem_cutter_executor]:   Sending move goal...
+[move_group-3] [INFO] [1777727593.559775426] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-3] [INFO] [1777727593.563060786] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-3] [INFO] [1777727593.571699480] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-3] [WARN] [1777727593.571823553] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-3] [INFO] [1777727593.571867609] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 1
+[move_group-3] [INFO] [1777727593.572340792] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-3] [INFO] [1777727593.572427662] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-3] [WARN] [1777727593.572457088] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-3] [INFO] [1777727593.572518199] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-3] [INFO] [1777727593.572590143] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-3] [INFO] [1777727593.573257697] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'gem_cutter' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-3] [INFO] [1777727593.573468289] [move_group]: Calling Planner 'OMPL'
+[gem_cutter_executor.py-8] [INFO] [1777727593.595832326] [gem_cutter_executor]:   Waiting for execution...

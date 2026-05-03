@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<!-- 
+    HARDWARE ONLY — Robot description for real hardware control
+    Uses gem_cutter_hardware/GemCutterHardware plugin (PCA9685 I2C)
+    
+    For simulation, use gem_cutter_arm.urdf.xacro instead
+    
+    Used by:
+    - gem_cutter_hardware/launch/moveit_hardware.launch.py
+    - gem_cutter_hardware/launch/robot_control.launch.py
+-->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="gem_cutter_arm">
+    <xacro:arg name="initial_positions_file" default="$(find gem_cutter_moveit_config)/config/initial_positions.yaml" />
+    <xacro:arg name="i2c_bus" default="1" />
+    <xacro:arg name="i2c_address" default="0x40" />
+    <xacro:arg name="pwm_frequency" default="50" />
+    <xacro:arg name="servo_calibration_file" default="$(find gem_cutter_hardware)/config/servo_calibration.yaml" />
+    <xacro:arg name="joint_mapping_file" default="$(find gem_cutter_hardware)/config/joint_mapping.yaml" />
+    <xacro:arg name="joint_calibration_file" default="$(find gem_cutter_hardware)/config/joint_calibration.yaml" />
+
+    <!-- Import gem_cutter_arm urdf file (5-DOF) -->
+    <xacro:include filename="$(find gem_cutter_description)/urdf/gem_cutter_arm.urdf.xacro" />
+
+    <!-- Import hardware control_xacro (PCA9685 I2C) -->
+    <xacro:include filename="$(find gem_cutter_moveit_config)/config/gem_cutter_arm_hardware.ros2_control.xacro" />
+
+    <!-- Use hardware ros2_control -->
+    <xacro:gem_cutter_arm_hardware_ros2_control 
+        name="GemCutterArm" 
+        i2c_bus="$(arg i2c_bus)"
+        i2c_address="$(arg i2c_address)"
+        pwm_frequency="$(arg pwm_frequency)"
+        servo_calibration_file="$(arg servo_calibration_file)"
+        joint_mapping_file="$(arg joint_mapping_file)"
+        initial_positions_file="$(arg initial_positions_file)"
+        joint_calibration_file="$(arg joint_calibration_file)"/>
+
+</robot>

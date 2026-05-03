@@ -1,0 +1,9 @@
+# Request
+string cut_type  # "round_brilliant", "pear", or "marquise"
+---
+# Response
+bool success
+string message
+
+
+
