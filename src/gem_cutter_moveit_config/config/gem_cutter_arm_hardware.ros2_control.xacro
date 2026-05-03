@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <!-- Real hardware ros2_control configuration -->
+    <!-- Usage: <xacro:gem_cutter_arm_hardware_ros2_control name="GemCutterArm" serial_port="/dev/ttyUSB0" baud_rate="115200" joint_mapping_file="$(find gem_cutter_hardware)/config/joint_mapping.yaml" joint_calibration_file="$(find gem_cutter_hardware)/config/joint_calibration.yaml" initial_positions_file="$(find gem_cutter_moveit_config)/config/initial_positions.yaml"/> -->
+    
+    <xacro:macro name="gem_cutter_arm_hardware_ros2_control" params="name serial_port baud_rate:=115200 joint_mapping_file initial_positions_file joint_calibration_file:=''">
+        <xacro:property name="initial_positions" value="${xacro.load_yaml(initial_positions_file)['initial_positions']}"/>
+
+        <ros2_control name="${name}" type="system">
+            <hardware>
+                <plugin>gem_cutter_hardware/GemCutterHardware</plugin>
+                <param name="serial_port">${serial_port}</param>
+                <param name="baud_rate">${baud_rate}</param>
+                <param name="joint_mapping_file">${joint_mapping_file}</param>
+                <param name="joint_calibration_file">${joint_calibration_file}</param>
+            </hardware>
+            <joint name="joint1_base_yaw">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint1_base_yaw']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <joint name="joint2_shoulder_pitch">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint2_shoulder_pitch']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <joint name="joint3_elbow_pitch">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint3_elbow_pitch']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <joint name="joint4_wrist_pitch">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint4_wrist_pitch']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <joint name="joint5_wrist_roll">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint5_wrist_roll']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+            <!-- joint6_tool_yaw is virtual - it exists in simulation but not on real hardware -->
+            <!-- We keep it here so MoveIt can work, but it will be fixed at 0 on real hardware -->
+            <joint name="joint6_tool_yaw">
+                <command_interface name="position"/>
+                <state_interface name="position">
+                  <param name="initial_value">${initial_positions['joint6_tool_yaw']}</param>
+                </state_interface>
+                <state_interface name="velocity"/>
+            </joint>
+
+        </ros2_control>
+    </xacro:macro>
+</robot>

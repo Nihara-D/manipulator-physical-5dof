@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<library path="libgem_cutter_hardware">
+  <class name="gem_cutter_hardware/GemCutterHardware" type="gem_cutter_hardware::GemCutterHardware" base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Hardware interface for gem cutter 5-DOF manipulator communicating via ESP32 serial interface
+    </description>
+  </class>
+</library>
+
+
+
+

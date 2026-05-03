@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!-- 
+    GAZEBO SIMULATION - Robot description for Gazebo with ros2_control
+    Uses mock_components for ros2_control and gz_ros2_control plugin for Gazebo integration
+    
+    For pure MoveIt simulation (no Gazebo), use gem_cutter_arm.urdf.xacro instead
+    For real hardware, use gem_cutter_arm_hardware.urdf.xacro instead
+    
+    Used by:
+    - sim_with_moveit.launch.py (Gazebo + MoveIt)
+-->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="gem_cutter_arm">
+    <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
+
+    <!-- Import gem_cutter_arm urdf file -->
+    <xacro:include filename="$(find gem_cutter_description)/urdf/gem_cutter_arm.urdf.xacro" />
+
+    <!-- Import Gazebo-specific control_xacro (uses mock_components for ros2_control) -->
+    <xacro:include filename="gem_cutter_arm_gazebo.ros2_control.xacro" />
+
+    <xacro:gem_cutter_arm_gazebo_ros2_control name="GazeboSystem" initial_positions_file="$(arg initial_positions_file)"/>
+
+    <!-- Gazebo plugin for ros2_control integration -->
+    <!-- This plugin bridges Gazebo physics with ros2_control -->
+    <gazebo>
+        <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+            <parameters>$(find gem_cutter_moveit_config)/config/ros2_controllers.yaml</parameters>
+            <namespace>/</namespace>
+        </plugin>
+    </gazebo>
+
+</robot>
+

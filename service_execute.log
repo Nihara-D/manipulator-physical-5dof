@@ -1,0 +1,5 @@
+requester: making request: gem_cutter_moveit_config.srv.ExecuteCut_Request(cut_type='marquise')
+
+response:
+gem_cutter_moveit_config.srv.ExecuteCut_Response(success=False, message='Cut partially failed')
+

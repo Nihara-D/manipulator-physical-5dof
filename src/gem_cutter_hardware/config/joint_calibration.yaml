@@ -1,0 +1,33 @@
+# Joint calibration configuration for gem_cutter_hardware
+# This file allows per-joint calibration to account for:
+# - ESP32 servo offset (if servo 90° is not actually joint 0°)
+# - Direction reversal (if positive joint angle should move servo in opposite direction)
+# - Fine-tuning of angle mapping
+
+joint_calibration:
+  joint1_base_yaw:
+    servo_offset: 90.0      # ESP32 servo angle offset (degrees). If ESP32 90° = joint 0°, this is 90
+    reverse_direction: false # Set to true if positive joint angle should move servo in opposite direction
+    # Example: If servo 0° = joint 0° (not 90°), set offset to 0
+    # Example: If servo moves opposite to expected, set reverse_direction: true
+    
+  joint2_shoulder_pitch:
+    servo_offset: 90.0
+    reverse_direction: false  # Try true if motion is opposite to RViz
+    
+  joint3_elbow_pitch:
+    servo_offset: 90.0
+    reverse_direction: false  # Try true if motion is opposite to RViz
+    
+  joint4_wrist_pitch:
+    servo_offset: 90.0
+    reverse_direction: false  # Try true if motion is opposite to RViz
+    
+  joint5_wrist_roll:
+    servo_offset: 90.0
+    reverse_direction: false  # Try true if motion is opposite to RViz
+
+# Note: If ESP32 considers 90° as 0° (i.e., servo 90° = joint 0°), keep offset at 90.0
+# If ESP32 considers 0° as 0° (i.e., servo 0° = joint 0°), set offset to 0.0
+# If motion is opposite to RViz, set reverse_direction: true for that joint
+

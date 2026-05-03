@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--This does not replace URDF, and is not an extension of URDF.
+    This is a format for representing semantic information about the robot structure.
+    A URDF file must exist for this robot as well, where the joints and the links that are referenced are defined
+-->
+<robot name="gem_cutter_arm">
+    <!--GROUPS: Representation of a set of joints and links. This can be useful for specifying DOF to plan for, defining arms, end effectors, etc-->
+    <!--LINKS: When a link is specified, the parent joint of that link (if it exists) is automatically included-->
+    <!--JOINTS: When a joint is specified, the child link of that joint (which will always exist) is automatically included-->
+    <!--CHAINS: When a chain is specified, all the links along the chain (including endpoints) are included in the group. Additionally, all the joints that are parents to included links are also included. This means that joints along the chain and the parent joint of the base link are included in the group-->
+    <!--SUBGROUPS: Groups can also be formed by referencing to already defined group names-->
+    <group name="gem_cutter">
+        <link name="base_link"/>
+        <link name="link1_pedestal"/>
+        <link name="link2_upper_arm"/>
+        <link name="link3_forearm"/>
+        <link name="link4_wrist_pitch_link"/>
+        <link name="link5_roll_body"/>
+        <link name="tool_mount"/>
+        <link name="ee_tool"/>
+        <link name="gem"/>
+        <joint name="virtual_joint"/>
+        <joint name="joint6_tool_yaw"/>
+        <joint name="joint5_wrist_roll"/>
+        <joint name="joint4_wrist_pitch"/>
+        <joint name="joint3_elbow_pitch"/>
+        <joint name="joint2_shoulder_pitch"/>
+        <joint name="joint1_base_yaw"/>
+        <joint name="ee_fixed"/>
+        <joint name="gem_joint"/>
+    </group>
+    <!--GROUP STATES: Purpose: Define a named state for a particular group, in terms of joint values. This is useful to define states like 'folded arms'-->
+    <group_state name="home" group="gem_cutter">
+        <joint name="joint1_base_yaw" value="0"/>
+        <joint name="joint2_shoulder_pitch" value="0"/>
+        <joint name="joint3_elbow_pitch" value="0"/>
+        <joint name="joint4_wrist_pitch" value="0"/>
+        <joint name="joint5_wrist_roll" value="0"/>
+        <joint name="joint6_tool_yaw" value="0"/>
+    </group_state>
+    <group_state name="pose1" group="gem_cutter">
+        <joint name="joint1_base_yaw" value="0"/>
+        <joint name="joint2_shoulder_pitch" value="-1.25"/>
+        <joint name="joint3_elbow_pitch" value="1.2182"/>
+        <joint name="joint4_wrist_pitch" value="0.7232"/>
+        <joint name="joint5_wrist_roll" value="0"/>
+        <joint name="joint6_tool_yaw" value="0"/>
+    </group_state>
+    <group_state name="pose2" group="gem_cutter">
+        <joint name="joint1_base_yaw" value="-1.6489"/>
+        <joint name="joint2_shoulder_pitch" value="-1.25"/>
+        <joint name="joint3_elbow_pitch" value="0.9862"/>
+        <joint name="joint4_wrist_pitch" value="0.6856"/>
+        <joint name="joint5_wrist_roll" value="1.5794"/>
+        <joint name="joint6_tool_yaw" value="0.8852"/>
+    </group_state>
+    <!--END EFFECTOR: Purpose: Represent information about an end effector.-->
+    <end_effector name="ee_tool" parent_link="tool_mount" group="gem_cutter"/>
+    <!--VIRTUAL JOINT: Purpose: this element defines a virtual joint between a robot link and an external frame of reference (considered fixed with respect to the robot)-->
+    <virtual_joint name="virtual_joint" type="fixed" parent_frame="world" child_link="base_link"/>
+    <!--DISABLE COLLISIONS: By default it is assumed that any link of the robot could potentially come into collision with any other link in the robot. This tag disables collision checking between a specified pair of links. -->
+    <disable_collisions link1="base_link" link2="link1_pedestal" reason="Adjacent"/>
+    <disable_collisions link1="ee_tool" link2="link3_forearm" reason="Never"/>
+    <disable_collisions link1="ee_tool" link2="link5_roll_body" reason="Default"/>
+    <disable_collisions link1="ee_tool" link2="tool_mount" reason="Adjacent"/>
+    <disable_collisions link1="link1_pedestal" link2="link2_upper_arm" reason="Adjacent"/>
+    <disable_collisions link1="link2_upper_arm" link2="link3_forearm" reason="Adjacent"/>
+    <disable_collisions link1="link2_upper_arm" link2="link4_wrist_pitch_link" reason="Never"/>
+    <disable_collisions link1="link3_forearm" link2="link4_wrist_pitch_link" reason="Adjacent"/>
+    <disable_collisions link1="link3_forearm" link2="link5_roll_body" reason="Never"/>
+    <disable_collisions link1="link3_forearm" link2="tool_mount" reason="Never"/>
+    <disable_collisions link1="link4_wrist_pitch_link" link2="link5_roll_body" reason="Adjacent"/>
+    <disable_collisions link1="link4_wrist_pitch_link" link2="tool_mount" reason="Never"/>
+    <disable_collisions link1="link5_roll_body" link2="tool_mount" reason="Adjacent"/>
+    <!-- Disable collision between ee_tool and gem (gem is attached to ee_tool) -->
+    <disable_collisions link1="ee_tool" link2="gem" reason="Attached"/>
+    <!-- Disable collision between gem and tool_mount (adjacent through ee_tool) -->
+    <disable_collisions link1="gem" link2="tool_mount" reason="Adjacent"/>
+    <!-- Disable collision between gem and other robot links -->
+    <disable_collisions link1="gem" link2="link5_roll_body" reason="Never"/>
+    <disable_collisions link1="gem" link2="link4_wrist_pitch_link" reason="Never"/>
+    <disable_collisions link1="gem" link2="link3_forearm" reason="Never"/>
+</robot>
